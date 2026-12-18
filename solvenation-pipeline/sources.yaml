@@ -1,0 +1,294 @@
+sources:
+- id: google_news_rss
+  name: Google News RSS (India)
+  stage: 1
+  type: news
+  access_method: rss
+  auth: free
+  rate_limit_seconds: 2.0
+  enabled: true
+  last_fetched: '2026-12-18T11:40:41Z'
+  notes: City-targeted India RSS queries (hl=en-IN&gl=IN&ceid=IN:en). No API key needed.
+  trust_tier: major
+- id: gdelt_india
+  name: GDELT Doc 2.0 API (India)
+  stage: 1
+  type: news
+  access_method: api
+  auth: free
+  rate_limit_seconds: 5.5
+  enabled: true
+  last_fetched: '2026-12-17T12:23:56Z'
+  notes: Global open news index filtered to sourcecountry:IN. Strictly max 1 request
+    per 5 seconds.
+  trust_tier: major
+- id: pib_rss
+  name: Press Information Bureau (PIB) India RSS
+  stage: 1
+  type: news
+  access_method: rss
+  auth: free
+  rate_limit_seconds: 2.0
+  enabled: true
+  last_fetched: '2026-12-18T11:40:56Z'
+  notes: Official Government of India press releases (digital initiatives, citizen
+    services).
+  trust_tier: official
+- id: indian_outlet_rss
+  name: Indian Outlet RSS Feeds
+  stage: 1
+  type: news
+  access_method: rss
+  auth: free
+  rate_limit_seconds: 2.0
+  enabled: true
+  last_fetched: '2026-12-18T11:40:55Z'
+  notes: Official RSS feeds from The Hindu, The Indian Express, Livemint, and Down
+    To Earth.
+  trust_tier: major
+- id: newsdata_api
+  name: NewsData.io (India)
+  stage: 1
+  type: news
+  access_method: api
+  auth: key
+  rate_limit_seconds: 2.0
+  enabled: true
+  last_fetched: '2026-12-17T12:23:27Z'
+  notes: Optional free news API (200 credits/day, 12h delay, attribution required).
+    Skips cleanly if NEWSDATA_API_KEY is empty.
+  trust_tier: major
+- id: cppp_tenders
+  name: CPPP Latest Tenders (eprocure.gov.in)
+  stage: 2
+  type: tender
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: true
+  last_fetched: null
+  notes: Portal uses CAPTCHA on live search; use import_manual.py (CSV or paste-a-link).
+  trust_tier: official
+- id: gem_tenders
+  name: GeM Published Bids (gem.gov.in)
+  stage: 2
+  type: tender
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: true
+  last_fetched: null
+  notes: Dynamic bid portal; use import_manual.py (CSV or paste-a-link) for software
+    bids.
+  trust_tier: official
+- id: mahatenders
+  name: MahaTenders (Maharashtra e-Procurement)
+  stage: 2
+  type: tender
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: true
+  last_fetched: null
+  notes: CAPTCHA-protected search; use import_manual.py (CSV or paste-a-link).
+  trust_tier: official
+- id: india_software_tenders_rss
+  name: India Municipal & State Software Tenders (Public RSS)
+  stage: 2
+  type: tender
+  access_method: rss
+  auth: free
+  rate_limit_seconds: 2.5
+  enabled: true
+  last_fetched: '2026-12-18T11:41:05Z'
+  notes: Public RSS discovery of Indian software RFPs and civic IT tenders (software-only
+    filter).
+  trust_tier: official
+- id: sih_and_gov_challenges
+  name: SIH / iDEX / Startup India / MeitY / AIM Challenges
+  stage: 2
+  type: challenge
+  access_method: rss
+  auth: free
+  rate_limit_seconds: 2.5
+  enabled: true
+  last_fetched: '2026-12-18T11:41:08Z'
+  notes: Public Indian civic/govtech software innovation challenges (software-only
+    filter).
+  trust_tier: official
+- id: global_challenges
+  name: Devpost / HeroX / Wazoku / Kaggle / Gitcoin
+  stage: 2
+  type: challenge
+  access_method: api_or_rss
+  auth: free
+  rate_limit_seconds: 2.5
+  enabled: true
+  last_fetched: '2026-12-17T12:24:22Z'
+  notes: Open innovation challenges (Devpost public API + civic/AI software filters).
+  trust_tier: other
+- id: ngo_csr_lists
+  name: NGO Darpan / GiveIndia / CSR Project Lists
+  stage: 2
+  type: challenge
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: true
+  last_fetched: null
+  notes: Manual CSV/link import for NGO/CSR software needs via import_manual.py.
+  trust_tier: other
+- id: reddit_india_cities
+  name: Reddit City Communities (r/pune, r/mumbai, etc.)
+  stage: 3
+  type: complaint
+  access_method: manual_leads_only
+  auth: manual_leads_only
+  rate_limit_seconds: 0
+  enabled: false
+  last_fetched: null
+  notes: 'Manual leads only: no API, no scraping, nothing stored. Reddit API now requires
+    approval and a commercial contract, and scraper workarounds break its terms. Use
+    Admin "Add a lead" to paste a confirming OFFICIAL or MAJOR source link.'
+  trust_tier: other
+- id: quora_india
+  name: Quora (India local Q&A)
+  stage: 3
+  type: complaint
+  access_method: manual_leads_only
+  auth: manual_leads_only
+  rate_limit_seconds: 0
+  enabled: false
+  last_fetched: null
+  notes: 'Manual leads only: no API, no scraping, nothing stored. Quora Terms of Service
+    forbid automated scraping. Use Admin "Add a lead" to paste a confirming OFFICIAL
+    or MAJOR source link.'
+  trust_tier: other
+- id: data_gov_in
+  name: Open Government Data Platform India (data.gov.in)
+  stage: 3
+  type: record
+  access_method: api
+  auth: key
+  rate_limit_seconds: 2.0
+  enabled: true
+  last_fetched: null
+  notes: Verified from public-apis. Official MeitY open-data REST API (free key).
+  trust_tier: official
+- id: world_bank_india
+  name: World Bank Open Data API (India)
+  stage: 3
+  type: record
+  access_method: api
+  auth: free
+  rate_limit_seconds: 1.5
+  enabled: true
+  last_fetched: '2026-12-17T12:24:27Z'
+  notes: Verified from public-apis. CC-BY 4.0, production allowed, no API key needed.
+  trust_tier: official
+- id: who_gho_india
+  name: WHO Global Health Observatory API (India)
+  stage: 3
+  type: record
+  access_method: api
+  auth: free
+  rate_limit_seconds: 1.5
+  enabled: true
+  last_fetched: '2026-12-17T12:24:29Z'
+  notes: Verified open health indicators API for India. No API key needed.
+  trust_tier: official
+- id: reliefweb_india
+  name: ReliefWeb API (UN OCHA — India)
+  stage: 3
+  type: record
+  access_method: api
+  auth: key
+  rate_limit_seconds: 2.0
+  enabled: true
+  last_fetched: null
+  notes: Verified from public-apis. Free UN OCHA API; requires a free registered appname.
+  trust_tier: official
+- id: prs_and_sansad
+  name: PRS India & Sansad.in Parliament Q&A
+  stage: 3
+  type: record
+  access_method: rss
+  auth: free
+  rate_limit_seconds: 2.5
+  enabled: true
+  last_fetched: '2026-12-18T11:41:10Z'
+  notes: Public parliamentary questions & civic policy briefs (last 12 months).
+  trust_tier: official
+- id: cpgrams_and_state_grievances
+  name: CPGRAMS / Aaple Sarkar / Municipal / Consumer Helpline
+  stage: 3
+  type: complaint
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: true
+  last_fetched: null
+  notes: Summary statistics or manual CSV/paste-a-link import; never logs in or scrapes
+    personal complaints.
+  trust_tier: official
+- id: change_org_india
+  name: Change.org (India civic petitions)
+  stage: 3
+  type: complaint
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: false
+  last_fetched: null
+  notes: 'Manual import only (decision: default manual). No public API/RSS allowing
+    bulk civic aggregation and Terms prohibit automated scraping.'
+  trust_tier: other
+- id: localcircles_india
+  name: LocalCircles (India civic polls & discussions)
+  stage: 3
+  type: complaint
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: false
+  last_fetched: null
+  notes: 'Manual import only (decision: default manual). Requires login for full threads,
+    no open API/RSS, and Terms prohibit scraping.'
+  trust_tier: other
+- id: play_store_reviews
+  name: Google Play Store Reviews (civic apps)
+  stage: 3
+  type: complaint
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: false
+  last_fetched: null
+  notes: 'Manual import only (decision: default manual). Official Google Play Developer
+    API only exposes reviews for apps you own; scraping third-party app reviews violates
+    Play Terms.'
+  trust_tier: other
+- id: app_store_reviews
+  name: Apple App Store Reviews (civic apps)
+  stage: 3
+  type: complaint
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: false
+  last_fetched: null
+  notes: 'Manual import only (decision: default manual). App Store Connect API only
+    exposes reviews for apps you own; third-party RSS feeds are undocumented/restricted.'
+  trust_tier: other
+- id: google_maps_reviews
+  name: Google Maps Reviews (public offices & hospitals)
+  stage: 3
+  type: complaint
+  access_method: manual_import
+  auth: manual_import
+  rate_limit_seconds: 3.0
+  enabled: false
+  last_fetched: null
+  notes: 'Manual import only (decision: default manual). Google Maps Platform Terms
+    prohibit caching/storing Places review content and require paid API billing.'
+  trust_tier: other

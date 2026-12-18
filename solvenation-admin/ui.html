@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solvenation Local Admin (127.0.0.1)</title>
+  <style>
+    :root {
+      --bg: #F4F0E7; --surface: #FBF9F4; --sunken: #ECE6D9;
+      --border: #DCD5C7; --border-strong: #C4BBA8;
+      --text: #1B1A17; --text-2: #5E5A50;
+      --primary: #2E5E4E; --primary-hover: #244C3F; --primary-tint: #E1EAE2; --on-primary: #F4F0E7;
+      --money: #A84A2A; --money-tint: #F1DDD2;
+      --marigold: #F2B33D; --hibiscus: #E85D75; --lime: #B9D86B; --sky: #A9D3E8; --lavender: #CDB9E8; --peach: #F8CBB0;
+      --on-sticker: #1B1A17;
+    }
+    [data-theme="dark"] {
+      --bg: #121411; --surface: #1A1D19; --sunken: #0E100D;
+      --border: #2E332B; --border-strong: #434A3F;
+      --text: #F1EDE3; --text-2: #B8B2A3;
+      --primary: #8FBFA9; --primary-hover: #A6D0BC; --primary-tint: #1F2E27; --on-primary: #121411;
+      --money: #E07B58; --money-tint: #33211A;
+      --marigold: #E5A732; --hibiscus: #F07A8F; --lime: #A8C95A; --sky: #8FC0D8; --lavender: #B8A2DA; --peach: #EBB596;
+      --on-sticker: #121411;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: Inter, system-ui, -apple-system, sans-serif; font-size: 15px; line-height: 1.5;
+    }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; margin: 0; }
+    a { color: var(--primary); }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 18px;
+    }
+    .card.selected { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
+    .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .between { justify-content: space-between; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px;
+      border-radius: 999px; font-size: 12px; font-weight: 600;
+    }
+    .pill-neutral { background: var(--sunken); color: var(--text-2); border: 1px solid var(--border); }
+    .pill-primary { background: var(--primary-tint); color: var(--primary); }
+    .pill-warn { background: var(--money-tint); color: var(--money); }
+    .pill-marigold { background: var(--marigold); color: var(--on-sticker); }
+    button {
+      font: inherit; cursor: pointer; border-radius: 999px; padding: 7px 14px;
+      border: 1px solid var(--border-strong); background: var(--bg); color: var(--text); font-size: 13px; font-weight: 600;
+    }
+    button:hover { background: var(--sunken); }
+    button.primary {
+      background: var(--primary); color: var(--on-primary); border-color: var(--primary-hover);
+      border-bottom-width: 3px;
+    }
+    button.primary:hover { background: var(--primary-hover); }
+    button.danger { border-color: var(--money); color: var(--money); background: var(--bg); }
+    button.danger:hover { background: var(--money-tint); }
+    button.tab { border-color: var(--border); background: var(--surface); color: var(--text-2); }
+    button.tab.active { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+    input, select, textarea {
+      font: inherit; background: var(--bg); color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; font-size: 14px;
+    }
+    input:focus, select:focus, textarea:focus { outline: 2px solid var(--primary); outline-offset: 1px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--sunken); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-2); }
+    .muted { color: var(--text-2); font-size: 13px; }
+    .toast {
+      position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      background: var(--surface); border: 1px solid var(--border-strong);
+      border-radius: 999px; padding: 9px 18px; font-size: 13px; font-weight: 600; z-index: 99;
+    }
+    .hidden { display: none !important; }
+    .score-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+    .score-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 6px 8px; font-size: 12px; }
+    .login-box { max-width: 400px; margin: 90px auto; }
+    label.field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <!-- LOGIN VIEW -->
+  <div id="login-view" class="wrap hidden">
+    <div class="card login-box">
+      <span class="pill pill-neutral">Local only · 127.0.0.1:4100</span>
+      <h1 style="margin-top:12px;font-size:28px;">Solvenation Admin</h1>
+      <p class="muted" style="margin:6px 0 18px;">Sign in to review pending cards, edit sources, and publish live problems.</p>
+      <form id="login-form" style="display:flex;flex-direction:column;gap:12px;">
+        <label class="field">Email
+          <input id="login-email" type="email" value="solvenation@gmail.com" required />
+        </label>
+        <label class="field">Password
+          <input id="login-pass" type="password" value="123456" required />
+        </label>
+        <p id="login-err" class="muted" style="color:var(--money);margin:0;"></p>
+        <button type="submit" class="primary">Sign in</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MAIN ADMIN VIEW -->
+  <div id="app-view" class="wrap hidden">
+    <!-- Top bar -->
+    <div class="row between" style="margin-bottom:16px;">
+      <div class="row">
+        <h1 style="font-size:26px;">Sol<span style="color:var(--primary);">venation</span> Admin</h1>
+        <span class="pill pill-neutral">Local 127.0.0.1</span>
+      </div>
+      <div class="row">
+        <button id="btn-publish" class="primary" type="button">Publish live JSON</button>
+        <button id="btn-undo" type="button">Undo publish (<span id="backup-count">0</span>)</button>
+        <button id="btn-theme" type="button">Dark mode</button>
+        <button id="btn-logout" type="button">Sign out</button>
+      </div>
+    </div>
+
+    <!-- Top stats strip -->
+    <div id="warnings-banner" class="hidden" style="margin-bottom:14px;"></div>
+    <div id="publish-banner" class="hidden" style="margin-bottom:14px;"></div>
+    <div class="grid-4" style="margin-bottom:18px;">
+      <div class="card">
+        <div class="muted">Pending review</div>
+        <div id="stat-pending" style="font-family:Georgia,serif;font-size:30px;">0</div>
+      </div>
+      <div class="card">
+        <div class="muted">Approved today</div>
+        <div id="stat-approved" style="font-family:Georgia,serif;font-size:30px;color:var(--primary);">0</div>
+      </div>
+      <div class="card">
+        <div class="muted">Sources failing</div>
+        <div id="stat-failing" style="font-family:Georgia,serif;font-size:30px;color:var(--money);">0</div>
+      </div>
+      <div class="card">
+        <div class="muted">Last run</div>
+        <div id="stat-lastrun" style="font-size:14px;font-weight:600;margin-top:8px;">—</div>
+      </div>
+    </div>
+
+    <!-- Navigation tabs -->
+    <div class="row between" style="border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:18px;">
+      <div class="row">
+        <button class="tab active" data-screen="review" type="button">1. Review</button>
+        <button class="tab" data-screen="live" type="button">2. Live &amp; Inbox</button>
+        <button class="tab" data-screen="sources" type="button">3. Sources &amp; Settings</button>
+        <button class="tab" data-screen="ai" type="button">4. AI Pipeline, Claims &amp; Usage</button>
+      </div>
+      <span class="muted" id="shortcut-hint">Shortcuts: Ctrl+K search · J/K select · A approve · E edit · R reject</span>
+    </div>
+
+    <!-- SCREEN 1: REVIEW -->
+    <section id="screen-review" style="display:flex;flex-direction:column;gap:14px;"></section>
+
+    <!-- SCREEN 2: LIVE -->
+    <section id="screen-live" class="hidden" style="display:flex;flex-direction:column;gap:18px;"></section>
+
+    <!-- SCREEN 3: SOURCES -->
+    <section id="screen-sources" class="hidden" style="display:flex;flex-direction:column;gap:18px;"></section>
+
+    <!-- SCREEN 4: AI PIPELINE, CLAIMS & USAGE -->
+    <section id="screen-ai" class="hidden" style="display:flex;flex-direction:column;gap:18px;"></section>
+  </div>
+
+  <!-- Ctrl+K Quick Search Modal -->
+  <div id="search-modal" class="hidden" style="position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:98;display:flex;align-items:flex-start;justify-content:center;padding-top:80px;">
+    <div class="card" style="width:min(620px,92vw);max-height:70vh;overflow:auto;">
+      <div class="row between" style="margin-bottom:10px;">
+        <strong>Quick Search (Ctrl+K)</strong>
+        <button type="button" onclick="closeSearch()">Esc</button>
+      </div>
+      <input id="search-input" type="search" placeholder="Search pending, live, triage, or generated records..." style="width:100%;" />
+      <div id="search-results" style="margin-top:10px;display:flex;flex-direction:column;gap:8px;"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script>
+    const TOPICS = ["Health", "Farming", "Education", "Small business", "City services", "Safety and transparency"];
+    const STATUSES = ["Spotted", "Many are facing this", "Fixed by others", "Stale", "Funded", "In progress", "Fixed", "Reopened"];
+    const REJECT_REASONS = ["not fixable by software", "not real", "too old", "duplicate", "sensitive", "unverified contact"];
+
+    const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    function getOrdinal(day) {
+      if (day >= 11 && day <= 13) return `${day}th`;
+      if (day % 10 === 1) return `${day}st`;
+      if (day % 10 === 2) return `${day}nd`;
+      if (day % 10 === 3) return `${day}rd`;
+      return `${day}th`;
+    }
+    function parseIsoIst(input) {
+      const s = String(input ?? "").trim();
+      if (!s || s === "Never" || s === "—") return null;
+      if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return new Date(`${s}T00:00:00+05:30`);
+      const norm = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}/.test(s) ? `${s.replace(" ", "T")}Z` : s;
+      const d = new Date(norm);
+      return Number.isNaN(d.getTime()) ? null : d;
+    }
+    function formatDate(input) {
+      const d = parseIsoIst(input);
+      if (!d) return String(input ?? "");
+      const parts = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(d);
+      const m = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      return `${getOrdinal(Number(m.day))} ${MONTHS[Number(m.month) - 1]}, ${m.year}`;
+    }
+    function formatDateTime(input) {
+      const d = parseIsoIst(input);
+      if (!d) return String(input ?? "");
+      const parts = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit", hour12: true }).formatToParts(d);
+      const m = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      return `${getOrdinal(Number(m.day))} ${MONTHS[Number(m.month) - 1]}, ${m.year}, ${m.hour}:${m.minute} ${(m.dayPeriod || "").toUpperCase()}`;
+    }
+
+    let state = null;
+    let activeScreen = "review";
+    let selectedIndex = 0;
+    let editingId = null;
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add("hidden"), 3200);
+    }
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    async function api(path, payload) {
+      const res = await fetch(path, payload ? {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      } : undefined);
+      return { status: res.status, data: await res.json() };
+    }
+
+    // Theme toggle
+    const savedTheme = localStorage.getItem("solvenation_admin_theme") || "light";
+    document.documentElement.dataset.theme = savedTheme;
+    document.getElementById("btn-theme").textContent = savedTheme === "dark" ? "Light mode" : "Dark mode";
+    document.getElementById("btn-theme").onclick = () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem("solvenation_admin_theme", next);
+      document.getElementById("btn-theme").textContent = next === "dark" ? "Light mode" : "Dark mode";
+    };
+
+    // Auth boot
+    async function boot() {
+      const me = await api("/api/me");
+      if (me.data.authenticated) {
+        document.getElementById("login-view").classList.add("hidden");
+        document.getElementById("app-view").classList.remove("hidden");
+        await refreshState();
+      } else {
+        document.getElementById("app-view").classList.add("hidden");
+        document.getElementById("login-view").classList.remove("hidden");
+      }
+    }
+
+    document.getElementById("login-form").onsubmit = async (e) => {
+      e.preventDefault();
+      const email = document.getElementById("login-email").value;
+      const password = document.getElementById("login-pass").value;
+      const res = await api("/api/login", { email, password });
+      if (res.data.ok) {
+        document.getElementById("login-err").textContent = "";
+        await boot();
+      } else {
+        document.getElementById("login-err").textContent = res.data.error || "Sign in failed";
+      }
+    };
+
+    document.getElementById("btn-logout").onclick = async () => {
+      await api("/api/logout", {});
+      await boot();
+    };
+
+    async function doPublish() {
+      if (!confirm("Publish all approved non-stale problems to data/live/problems.json? (Previous file is backed up automatically.)")) return;
+      const banner = document.getElementById("publish-banner");
+      try {
+        const res = await api("/api/publish", {});
+        if (res.status !== 200 || !res.data.ok) {
+          banner.classList.remove("hidden");
+          banner.innerHTML = `<div class="card" style="border-color:var(--money);background:var(--money-tint);color:var(--money);padding:12px 16px;">
+            <strong>Publish failed (HTTP ${res.status}):</strong> ${esc(res.data.error || "Unknown error")}
+          </div>`;
+          showToast("Publish failed — see banner.");
+          return;
+        }
+        const d = res.data;
+        const skippedHtml = (d.skipped_cards || []).length
+          ? `<div class="muted" style="margin-top:4px;">Skipped (${d.skipped_cards.length}): ${d.skipped_cards.map(s => `${esc(s.id)} [${esc(s.reason)}]`).join(" · ")}</div>`
+          : "";
+        banner.classList.remove("hidden");
+        banner.innerHTML = `<div class="card" style="border-color:var(--primary);background:var(--primary-tint);padding:12px 16px;">
+          <strong>Published ${d.exported_count} card(s)</strong> to <code>${esc(d.live_path)}</code> at ${esc(formatDateTime(d.published_at))}.
+          ${skippedHtml}
+        </div>`;
+        showToast(`Published ${d.exported_count} cards to problems.json.`);
+        await refreshState();
+      } catch (err) {
+        banner.classList.remove("hidden");
+        banner.innerHTML = `<div class="card" style="border-color:var(--money);background:var(--money-tint);color:var(--money);padding:12px 16px;">
+          <strong>Publish error:</strong> ${esc(String(err))}
+        </div>`;
+        showToast("Publish failed!");
+      }
+    }
+
+    window.doPublish = doPublish;
+    document.getElementById("btn-publish").onclick = doPublish;
+
+    document.getElementById("btn-undo").onclick = async () => {
+      const res = await api("/api/publish/undo", {});
+      showToast(res.data.message || "Undo complete.");
+      await refreshState();
+    };
+
+    document.querySelectorAll("button.tab").forEach(btn => {
+      btn.onclick = () => {
+        activeScreen = btn.dataset.screen;
+        document.querySelectorAll("button.tab").forEach(b => b.classList.toggle("active", b === btn));
+        ["review", "live", "sources", "ai"].forEach(sc => {
+          document.getElementById("screen-" + sc).classList.toggle("hidden", sc !== activeScreen);
+        });
+        document.getElementById("shortcut-hint").classList.toggle("hidden", activeScreen !== "review");
+      };
+    });
+
+    async function refreshState() {
+      const res = await api("/api/state");
+      if (res.status === 401) { await boot(); return; }
+      state = res.data;
+      document.getElementById("stat-pending").textContent = state.top.pending_count;
+      document.getElementById("stat-approved").textContent = state.top.approved_today;
+      document.getElementById("stat-failing").textContent = state.top.sources_failing;
+      document.getElementById("stat-lastrun").textContent = state.top.last_run ? formatDateTime(state.top.last_run) : "—";
+      document.getElementById("backup-count").textContent = state.top.backup_count;
+      const warnEl = document.getElementById("warnings-banner");
+      const warns = state.warnings || [];
+      if (warns.length) {
+        warnEl.classList.remove("hidden");
+        warnEl.innerHTML = `<div class="card" style="border-color:var(--money);background:var(--money-tint);color:var(--money);padding:12px 16px;">
+          <strong>Model / System Warnings (${warns.length}):</strong>
+          <ul style="margin:6px 0 0 18px;padding:0;font-size:13px;">
+            ${warns.map(w => `<li>${esc(w.message)}</li>`).join("")}
+          </ul>
+        </div>`;
+      } else {
+        warnEl.classList.add("hidden");
+        warnEl.innerHTML = "";
+      }
+      selectedIndex = Math.min(selectedIndex, Math.max(0, state.pending.length - 1));
+      renderReview();
+      renderLive();
+      renderSources();
+      renderAI();
+    }
+
+    function renderAI() {
+      const root = document.getElementById("screen-ai");
+      const usage = state.ai_usage || [];
+      const quotas = state.quotas || [];
+      const gen = state.generated || [];
+      const triage = state.triage || [];
+      const rejected = state.rejected || [];
+
+      root.innerHTML = `
+        <div class="grid-2">
+          <div class="card">
+            <h2 style="font-size:20px;margin-bottom:10px;">AI Usage &amp; Model Performance</h2>
+            ${usage.length ? `
+              <table>
+                <thead><tr><th>Provider</th><th>Actual Model</th><th>Calls (OK)</th><th>Avg ms</th><th>Tokens (In/Out)</th></tr></thead>
+                <tbody>
+                  ${usage.map(u => `
+                    <tr>
+                      <td>${esc(u.provider)}</td>
+                      <td><code>${esc(u.actual_model)}</code></td>
+                      <td>${u.calls} (${u.ok_calls})</td>
+                      <td>${u.avg_latency_ms || 0}</td>
+                      <td>${u.total_in || 0} / ${u.total_out || 0}</td>
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            ` : `<p class="muted">No AI calls logged yet. Add GEMINI_API_KEY and OPENROUTER_API_KEY in .env to run live models.</p>`}
+          </div>
+          <div class="card">
+            <h2 style="font-size:20px;margin-bottom:10px;">Daily Quotas (Today UTC)</h2>
+            ${quotas.length ? quotas.map(q => `
+              <div class="row between" style="border-top:1px solid var(--border);padding:8px 0;font-size:13px;">
+                <span><strong>${esc(q.provider)}</strong> · <code>${esc(q.model_id)}</code></span>
+                <span class="pill pill-neutral">${q.calls_used} / ${q.daily_limit} calls</span>
+              </div>
+            `).join("") : `<p class="muted">No quota usage recorded today.</p>`}
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="font-size:20px;margin-bottom:10px;">Generated Records &amp; Claim-by-Claim Verification (${gen.length})</h2>
+          ${gen.length ? gen.map(g => {
+            const p = JSON.parse(g.payload_json || "{}");
+            const ver = g.verification;
+            return `
+              <div style="border-top:1px solid var(--border);padding:12px 0;">
+                <div class="row between">
+                  <div class="row">
+                    <span class="pill ${g.record_type === 'procurement_opportunity' ? 'pill-marigold' : 'pill-primary'}">${esc(g.record_type)}</span>
+                    <span class="pill pill-neutral">${esc(g.status)}</span>
+                    <strong>${esc(p.title || g.id)}</strong>
+                  </div>
+                  <button type="button" onclick="reverifyRecord('${esc(g.id)}')">Re-verify</button>
+                </div>
+                <div class="muted" style="margin-top:4px;">
+                  Writer: <code>${esc(g.actual_model || g.requested_model)}</code> (${esc(g.prompt_version)})
+                  ${ver ? ` · Verifier: <code>${esc(ver.actual_model || ver.requested_model)}</code> (${esc(ver.status)})` : ""}
+                </div>
+                ${(g.claims || []).map(c => `
+                  <div style="margin-top:6px;padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--border);font-size:13px;">
+                    <span class="pill pill-neutral">${esc(c.tag)}</span>
+                    <span class="pill ${c.verdict === 'supported' ? 'pill-primary' : 'pill-warn'}">${esc(c.verdict || 'pending')}</span>
+                    ${c.quote_verified_by_code ? `<span class="pill pill-primary">quote verified in code</span>` : ""}
+                    <div style="margin-top:4px;">${esc(c.text)}</div>
+                    ${c.exact_quote ? `<div class="muted" style="margin-top:2px;">Quote: &ldquo;${esc(c.exact_quote)}&rdquo;</div>` : ""}
+                  </div>
+                `).join("")}
+              </div>
+            `;
+          }).join("") : `<p class="muted">No Stage 4 generated records yet.</p>`}
+        </div>
+
+        <div class="card">
+          <h2 style="font-size:20px;margin-bottom:10px;">Recent Triage Results (${triage.length}) &amp; Rejected Audit (${rejected.length})</h2>
+          ${triage.length ? `
+            <div style="overflow-x:auto;">
+              <table>
+                <thead><tr><th>Category</th><th>Headline</th><th>Model</th><th>Reason</th></tr></thead>
+                <tbody>
+                  ${triage.slice(0, 20).map(t => `
+                    <tr>
+                      <td><span class="pill ${t.category === 'irrelevant' || t.category === 'sensitive' ? 'pill-warn' : 'pill-neutral'}">${esc(t.category)}</span></td>
+                      <td>${esc(t.headline)}</td>
+                      <td><code>${esc(t.actual_model || t.requested_model)}</code></td>
+                      <td class="muted">${esc(t.reject_reason || "—")}</td>
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
+          ` : `<p class="muted">No triage results yet.</p>`}
+        </div>
+      `;
+    }
+
+    window.reverifyRecord = async (id) => {
+      const res = await api("/api/record/reverify", { id });
+      showToast(res.data.ok ? `Re-verification: ${res.data.result?.status}` : (res.data.error || "Failed"));
+      await refreshState();
+    };
+
+    window.closeSearch = () => document.getElementById("search-modal").classList.add("hidden");
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        const modal = document.getElementById("search-modal");
+        modal.classList.toggle("hidden");
+        if (!modal.classList.contains("hidden")) {
+          const inp = document.getElementById("search-input");
+          inp.value = "";
+          inp.focus();
+          renderQuickSearch("");
+        }
+      } else if (e.key === "Escape") {
+        window.closeSearch();
+      }
+    });
+    document.getElementById("search-input")?.addEventListener("input", (e) => renderQuickSearch(e.target.value));
+    function renderQuickSearch(q) {
+      const out = document.getElementById("search-results");
+      if (!state || !out) return;
+      const needle = (q || "").trim().toLowerCase();
+      const pool = [
+        ...(state.pending || []).map(x => ({ kind: "Pending", title: x.title, sub: `${x.city} · ${x.topic}` })),
+        ...(state.live || []).map(x => ({ kind: "Live", title: x.title, sub: `${x.city} · ${x.problem_status}` })),
+        ...(state.triage || []).map(x => ({ kind: `Triage: ${x.category}`, title: x.headline, sub: x.reject_reason || x.outlet })),
+      ].filter(item => !needle || `${item.title} ${item.sub} ${item.kind}`.toLowerCase().includes(needle)).slice(0, 12);
+      out.innerHTML = pool.length ? pool.map(i => `
+        <div style="padding:8px 10px;border:1px solid var(--border);border-radius:10px;background:var(--bg);font-size:13px;">
+          <span class="pill pill-neutral">${esc(i.kind)}</span> <strong>${esc(i.title)}</strong>
+          <div class="muted">${esc(i.sub)}</div>
+        </div>
+      `).join("") : `<p class="muted">No matching records.</p>`;
+    }
+
+    function renderReview() {
+      const root = document.getElementById("screen-review");
+      const need2nd = state.needs_second_source || [];
+      const need2ndHtml = need2nd.length ? `
+        <div class="card" style="border-color:var(--marigold);">
+          <div class="row between">
+            <div>
+              <strong>Needs 2nd Source (${need2nd.length})</strong>
+              <span class="muted"> — passed all other safety checks except the 2-major/1-official source gate. Add a confirming source link in Screen 3 to promote.</span>
+            </div>
+          </div>
+          <ul style="margin:8px 0 0 18px;padding:0;font-size:13px;">
+            ${need2nd.slice(0, 6).map(h => `<li><code>${esc(h.id)}</code> — <strong>${esc(h.title)}</strong> (${esc(h.city)})</li>`).join("")}
+          </ul>
+        </div>
+      ` : "";
+
+      if (!state.pending.length) {
+        root.innerHTML = need2ndHtml + `<div class="card"><p class="muted" style="margin:0;">No pending cards to review. Run sources in Screen 3 to pull fresh items.</p></div>`;
+        return;
+      }
+
+      const mergeTargets = [...state.live, ...state.pending];
+
+      root.innerHTML = need2ndHtml + state.pending.map((c, idx) => {
+        const srcs = JSON.parse(c.sources_json || "[]");
+        const loc = c.location_json ? JSON.parse(c.location_json) : null;
+        const contact = c.official_contact_json ? JSON.parse(c.official_contact_json) : null;
+        const wcbb = c.what_could_be_built_json ? JSON.parse(c.what_could_be_built_json) : null;
+        const isSel = idx === selectedIndex;
+        const isEdit = editingId === c.id;
+
+        return `
+          <article class="card ${isSel ? "selected" : ""}" data-idx="${idx}">
+            <div class="row between">
+              <div class="row">
+                <span class="pill pill-primary">${esc(c.topic)}</span>
+                <span class="pill pill-neutral">${esc(c.city)}, ${esc(c.state)}</span>
+                <span class="pill pill-marigold">Score ${c.score_total}/8</span>
+                ${c.verified ? `<span class="pill pill-primary">Verified source</span>` : ""}
+                ${c.sensitive ? `<span class="pill pill-warn">SENSITIVE — word carefully</span>` : ""}
+              </div>
+              <span class="muted">Newest source: ${esc(formatDate(c.newest_source_date))}</span>
+            </div>
+
+            ${isEdit ? `
+              <form class="edit-form" data-id="${esc(c.id)}" style="display:flex;flex-direction:column;gap:10px;margin-top:12px;">
+                <label class="field">Title <input name="title" value="${esc(c.title)}" required /></label>
+                <label class="field">Summary <textarea name="summary" rows="2" required>${esc(c.summary)}</textarea></label>
+                <div class="grid-2">
+                  <label class="field">Topic
+                    <select name="topic">${TOPICS.map(t => `<option ${t === c.topic ? "selected" : ""}>${esc(t)}</option>`).join("")}</select>
+                  </label>
+                  <label class="field">City <input name="city" value="${esc(c.city)}" /></label>
+                  <label class="field">Who pays <input name="who_pays" value="${esc(c.who_pays)}" /></label>
+                  <label class="field">One-line idea <input name="one_line_idea" value="${esc(c.one_line_idea)}" /></label>
+                </div>
+                <label class="row" style="font-size:13px;"><input type="checkbox" name="sensitive" ${c.sensitive ? "checked" : ""} /> Sensitive topic (deaths, crime, health scare)</label>
+                <div class="row">
+                  <button type="submit" class="primary">Save edit</button>
+                  <button type="button" onclick="cancelEdit()">Cancel</button>
+                </div>
+              </form>
+            ` : `
+              <h2 style="margin-top:10px;font-size:21px;">${esc(c.title)}</h2>
+              <p class="muted" style="margin:6px 0;">${esc(c.summary)}</p>
+              <p style="margin:6px 0;font-size:13px;"><strong>Idea:</strong> ${esc(c.one_line_idea)} · <strong>Who pays:</strong> ${esc(c.who_pays)}</p>
+            `}
+
+            <div class="score-grid">
+              <div class="score-box">Digital: <strong>${c.score_digital}/2</strong></div>
+              <div class="score-box">Buildable: <strong>${c.score_buildable}/2</strong></div>
+              <div class="score-box">Payable: <strong>${c.score_payable}/2</strong></div>
+              <div class="score-box">Confirmed: <strong>${c.score_confirmed}/2</strong></div>
+            </div>
+
+            <div style="margin-top:12px;border-top:1px solid var(--border);padding-top:10px;">
+              <div class="muted" style="font-weight:600;margin-bottom:4px;">Sources (${srcs.length}):</div>
+              ${srcs.map(s => `
+                <div style="font-size:13px;margin-bottom:3px;">
+                  <span class="pill pill-neutral">${esc(s.type)}</span>
+                  <strong>${esc(s.publisher)}</strong> (${esc(formatDate(s.date))}) —
+                  <a href="${esc(s.finalUrl || s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>
+                </div>
+              `).join("")}
+            </div>
+
+            <div style="margin-top:12px;border-top:1px solid var(--border);padding-top:10px;display:grid;gap:8px;">
+              <div style="font-size:13px;">
+                <strong>Extracted location:</strong>
+                ${loc ? `${esc(loc.text)} ${loc.level ? `(${esc(loc.level)})` : ""}` : "Not extracted yet"}
+                ${loc?.sourceUrl ? ` — <a href="${esc(loc.sourceUrl)}" target="_blank" rel="noopener noreferrer">source</a>` : ""}
+              </div>
+              <div style="font-size:13px;">
+                <strong>Official contact:</strong>
+                ${contact ? `${esc(contact.orgName)} · ${esc(contact.phone || "no phone")} · ${esc(contact.email || "no email")} (<a href="${esc(contact.sourceUrl)}" target="_blank" rel="noopener noreferrer">official page</a>, verified ${esc(formatDate(contact.verifiedAt))})` : "<span class='muted'>None found (null)</span>"}
+              </div>
+              ${wcbb ? `
+                <div style="font-size:13px;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:8px 10px;">
+                  <strong>Detailed brief:</strong> ${esc(wcbb.solutionName)} ·
+                  <span class="pill pill-neutral">confidence: ${esc(wcbb.confidence)}</span> ·
+                  <span class="muted">${esc(wcbb.effortWeeks || "4-6 weeks (estimate)")}</span>
+                </div>
+              ` : ""}
+              <div class="row" style="font-size:13px;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:8px 10px;">
+                <span class="muted" style="font-weight:600;">Review checklist:</span>
+                <label class="row" style="gap:6px;cursor:pointer;">
+                  <input type="checkbox" id="chk-loc-${esc(c.id)}" />
+                  <span>location matches the sources</span>
+                </label>
+                <label class="row" style="gap:6px;cursor:pointer;">
+                  <input type="checkbox" id="chk-cnt-${esc(c.id)}" />
+                  <span>contact is from an official page and still works</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="row between" style="margin-top:14px;border-top:1px solid var(--border);padding-top:12px;">
+              <div class="row">
+                <button class="primary" type="button" onclick="approveCard('${esc(c.id)}')">Approve (A)</button>
+                <button type="button" onclick="startEdit('${esc(c.id)}')">Edit inline (E)</button>
+              </div>
+              <div class="row">
+                <select id="rej-${esc(c.id)}">${REJECT_REASONS.map(r => `<option value="${esc(r)}">${esc(r)}</option>`).join("")}</select>
+                <button class="danger" type="button" onclick="rejectCard('${esc(c.id)}')">Reject (R)</button>
+                <select id="mrg-${esc(c.id)}" style="max-width:190px;">
+                  <option value="">Merge into...</option>
+                  ${mergeTargets.filter(t => t.id !== c.id).slice(0, 25).map(t => `<option value="${esc(t.id)}">${esc(t.title.slice(0, 48))}</option>`).join("")}
+                </select>
+                <button type="button" onclick="mergeCard('${esc(c.id)}')">Merge (M)</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      root.querySelectorAll("form.edit-form").forEach(form => {
+        form.onsubmit = async (e) => {
+          e.preventDefault();
+          const fd = new FormData(form);
+          await api("/api/candidate/edit", {
+            id: form.dataset.id,
+            title: fd.get("title"),
+            summary: fd.get("summary"),
+            topic: fd.get("topic"),
+            city: fd.get("city"),
+            who_pays: fd.get("who_pays"),
+            one_line_idea: fd.get("one_line_idea"),
+            sensitive: fd.get("sensitive") === "on",
+          });
+          editingId = null;
+          showToast("Card updated.");
+          await refreshState();
+        };
+      });
+    }
+
+    function renderLive() {
+      const root = document.getElementById("screen-live");
+      const needs = state.needs_checking || [];
+      root.innerHTML = `
+        <div class="card">
+          <div class="row between" style="margin-bottom:12px;">
+            <div>
+              <h2 style="font-size:22px;">Needs checking inbox (${needs.length})</h2>
+              <p class="muted" style="margin:2px 0 0;">Automatic watcher signals &amp; public reports. Status never changes until you confirm.</p>
+            </div>
+            <button class="primary" type="button" onclick="runNow('stage6')">Run Watcher now</button>
+          </div>
+          ${needs.length ? needs.map(item => {
+            const evs = JSON.parse(item.evidence_json || "[]");
+            const daysText = item.days_since_human !== null ? `${item.days_since_human} days since last human confirmation` : "No human confirmation logged yet";
+            return `
+              <div style="border-top:1px solid var(--border);padding:14px 0;">
+                <div class="row between">
+                  <div class="row">
+                    <span class="pill ${item.confidence === 'High' ? 'pill-warn' : 'pill-marigold'}">${esc(item.confidence)} confidence</span>
+                    <strong>${esc(item.problem_title)}</strong>
+                  </div>
+                  <span class="muted">${esc(daysText)}</span>
+                </div>
+                <p class="muted" style="margin:6px 0;">${esc(item.reason)}</p>
+                <div style="margin:8px 0;">
+                  ${evs.map(ev => `
+                    <div style="font-size:13px;margin-bottom:3px;">
+                      <span class="pill pill-neutral">${esc(ev.areaLevel || 'city')} · ${ev.isLiveNotAnnounced ? 'Live' : 'Announced'}</span>
+                      <strong>${esc(ev.outlet)}</strong> (${esc(formatDate(ev.date))}) —
+                      <a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer">${esc(ev.summary || ev.url)}</a>
+                    </div>
+                  `).join("")}
+                </div>
+                <div class="row" style="margin-top:10px;">
+                  <button class="primary" type="button" onclick="resolveWatch(${item.id}, 'still_problem')">Still a problem</button>
+                  <button type="button" onclick="resolveWatchFixedByOthers(${item.id})">Fixed by others (note + link)</button>
+                  <button type="button" onclick="askLocalChecker(${item.id})">Ask the local checker</button>
+                  <button class="danger" type="button" onclick="resolveWatch(${item.id}, 'dismiss')">Dismiss</button>
+                </div>
+                ${item.checker_todo_asked_at ? `
+                  <div style="margin-top:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:10px;">
+                    <div class="muted"><strong>Local checker to-do</strong> (asked ${esc(formatDate(item.checker_todo_asked_at))}): &ldquo;${esc(item.checker_question || 'Is this still a problem?')}&rdquo;</div>
+                    ${item.checker_answer ? `
+                      <div style="margin-top:4px;font-size:13px;"><strong>Logged answer (${esc(formatDate(item.checker_answered_at))}):</strong> ${esc(item.checker_answer)}</div>
+                    ` : `
+                      <div class="row" style="margin-top:8px;">
+                        <input id="chk-ans-${item.id}" type="text" placeholder="Log local checker's answer..." style="flex:1;" />
+                        <button type="button" onclick="logCheckerAnswer(${item.id})">Save answer &amp; date</button>
+                      </div>
+                    `}
+                  </div>
+                ` : ""}
+              </div>
+            `;
+          }).join("") : `<p class="muted">All clear — no open 'Needs checking' alerts.</p>`}
+        </div>
+
+        <div class="card">
+          <h2 style="font-size:22px;margin-bottom:12px;">Published &amp; approved problems (${state.live.length})</h2>
+          ${state.live.length ? `
+            <div style="overflow-x:auto;">
+              <table>
+                <thead><tr><th>Title</th><th>City / Topic</th><th>Review</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody>
+                  ${state.live.map(p => `
+                    <tr>
+                      <td><strong>${esc(p.title)}</strong><div class="muted">${esc(p.one_line_idea)}</div></td>
+                      <td>${esc(p.city)} · ${esc(p.topic)}</td>
+                      <td><span class="pill ${p.review_status === 'stale' ? 'pill-warn' : 'pill-primary'}">${esc(p.review_status)}</span></td>
+                      <td>
+                        <select onchange="changeLiveStatus('${esc(p.id)}', this.value)">
+                          ${STATUSES.map(st => `<option ${st === p.problem_status ? "selected" : ""}>${esc(st)}</option>`).join("")}
+                        </select>
+                      </td>
+                      <td>
+                        ${p.review_status !== 'stale' ? `<button class="danger" type="button" onclick="archiveStale('${esc(p.id)}')">Archive stale</button>` : `<span class="muted">Archived</span>`}
+                      </td>
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
+          ` : `<p class="muted">No approved problems yet. Approve cards in Screen 1 and click Publish.</p>`}
+        </div>
+
+        <div class="card">
+          <h2 style="font-size:22px;margin-bottom:10px;">Possibly fixed &amp; Stale suggestions inbox (${state.suggestions.length})</h2>
+          ${state.suggestions.length ? state.suggestions.map(s => `
+            <div class="row between" style="border-top:1px solid var(--border);padding:10px 0;">
+              <div>
+                <span class="pill ${s.suggestion_type === 'possibly_fixed' ? 'pill-primary' : 'pill-warn'}">${esc(s.suggestion_type)}</span>
+                <strong style="margin-left:6px;">${esc(s.problem_title)}</strong>
+                <div class="muted" style="margin-top:4px;">${esc(s.reason)} ${s.evidence_url ? `<a href="${esc(s.evidence_url)}" target="_blank">source</a>` : ""}</div>
+              </div>
+              <div class="row">
+                <button class="primary" type="button" onclick="resolveSuggestion(${s.id}, 'confirm')">Confirm</button>
+                <button type="button" onclick="resolveSuggestion(${s.id}, 'dismiss')">Dismiss</button>
+              </div>
+            </div>
+          `).join("") : `<p class="muted">No open suggestions right now.</p>`}
+        </div>
+      `;
+    }
+
+    function renderSources() {
+      const root = document.getElementById("screen-sources");
+      const fresh = state.config.freshness || {};
+      const ai = state.config.ai || {};
+      const citiesText = (state.config.cities || []).map(c => `${c.name}, ${c.state}`).join("\n");
+
+      root.innerHTML = `
+        <div class="card">
+          <div class="row between" style="margin-bottom:12px;">
+            <h2 style="font-size:22px;">Sources (${state.sources.length})</h2>
+            <div class="row">
+              <button class="primary" type="button" onclick="runNow('all')">Run all now</button>
+              <button type="button" onclick="runNow('stage1')">Run News</button>
+              <button type="button" onclick="runNow('stage2')">Run Tenders/Challenges</button>
+              <button type="button" onclick="runNow('stage3')">Run Records</button>
+              <button type="button" onclick="runNow('stage4')">Run Filter/Dedup</button>
+            </div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table>
+              <thead><tr><th>Source</th><th>Type / Auth</th><th>Last fetched</th><th>Fetched</th><th>Accepted</th><th>Error</th><th>On/Off</th></tr></thead>
+              <tbody>
+                ${state.sources.map(s => `
+                  <tr>
+                    <td><strong>${esc(s.name)}</strong><div class="muted">${esc(s.notes || "")}</div></td>
+                    <td>${esc(s.type)} · ${esc(s.auth)}</td>
+                    <td>${esc(s.last_fetched ? formatDateTime(s.last_fetched) : "Never")}</td>
+                    <td>${s.items_fetched}</td>
+                    <td>${esc(s.accepted_rate)}</td>
+                    <td style="color:var(--money);max-width:220px;">${esc(s.last_error || "—")}</td>
+                    <td>
+                      <button type="button" onclick="toggleSource('${esc(s.id)}', ${!s.enabled})">${s.enabled ? "On" : "Off"}</button>
+                    </td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+          <pre id="run-output" class="hidden" style="margin-top:12px;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;font-size:12px;overflow-x:auto;"></pre>
+        </div>
+
+        <div class="grid-2">
+          <!-- Manual lead (paste confirming OFFICIAL or MAJOR source only) -->
+          <div class="card">
+            <h3 style="font-size:19px;margin-bottom:6px;">Add a Lead (Confirming Official / Major Source)</h3>
+            <p class="muted" style="margin:0 0 10px;">Spotted a lead on Reddit or Quora? Never paste the Reddit/Quora link. Paste only the confirming <strong>official</strong> or <strong>major outlet</strong> source URL.</p>
+            <form id="add-lead-form" style="display:flex;flex-direction:column;gap:8px;">
+              <input name="url" type="url" placeholder="Confirming official or major source URL (https://...)" required />
+              <input name="title" type="text" placeholder="Headline / official notice title" required />
+              <div class="row">
+                <input name="outlet" type="text" placeholder="Official / major outlet (e.g. PIB, The Hindu)" style="flex:1;" required />
+                <input name="city" type="text" placeholder="City as stated (leave blank if unknown)" style="flex:1;" />
+                <select name="source_type">
+                  <option value="news">news</option><option value="tender">tender</option>
+                  <option value="record">record</option><option value="challenge">challenge</option>
+                </select>
+              </div>
+              <button type="submit" class="primary">Add confirmed source</button>
+            </form>
+            <div style="margin-top:14px;border-top:1px solid var(--border);padding-top:12px;">
+              <label class="field">Upload CSV (manual_imports/tenders_template.csv format)
+                <input id="csv-upload" type="file" accept=".csv" />
+              </label>
+            </div>
+          </div>
+
+          <!-- Keys status + AI model + Freshness + Cities -->
+          <div class="card">
+            <h3 style="font-size:19px;margin-bottom:10px;">Keys, AI Model &amp; Freshness</h3>
+            <div class="row" style="margin-bottom:12px;">
+              ${Object.entries(state.keys).map(([k, set]) => `
+                <span class="pill ${set ? 'pill-primary' : 'pill-neutral'}">${esc(k)}: ${set ? 'Set' : 'Not set'}</span>
+              `).join("")}
+            </div>
+            <form id="config-form" style="display:flex;flex-direction:column;gap:10px;">
+              <div class="row">
+                <label class="field" style="flex:1;">AI Provider
+                  <select name="ai_provider">
+                    <option value="gemini" ${ai.provider === "gemini" ? "selected" : ""}>Gemini (free tier)</option>
+                    <option value="ollama" ${ai.provider === "ollama" ? "selected" : ""}>Local Ollama</option>
+                  </select>
+                </label>
+                <label class="field" style="flex:1;">Model ID
+                  <input name="ai_model" value="${esc(ai.provider === "ollama" ? (ai.ollama_model || "") : (ai.gemini_model || ""))}" />
+                </label>
+              </div>
+              <div class="row">
+                <label class="field" style="flex:1;">News pull (days)
+                  <input name="daily_pull_days" type="number" value="${fresh.news?.daily_pull_days ?? 7}" />
+                </label>
+                <label class="field" style="flex:1;">Stale after (days)
+                  <input name="stale_after_days" type="number" value="${fresh.news?.stale_after_days ?? 60}" />
+                </label>
+                <label class="field" style="flex:1;">Parliament (months)
+                  <input name="parliament_months" type="number" value="${fresh.parliament?.max_months ?? 12}" />
+                </label>
+              </div>
+              <label class="field">Cities (one per line: City, State)
+                <textarea name="cities_text" rows="4">${esc(citiesText)}</textarea>
+              </label>
+              <button type="submit" class="primary">Save pipeline settings</button>
+            </form>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("add-lead-form").onsubmit = async (e) => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        const res = await api("/api/leads/add", Object.fromEntries(fd.entries()));
+        if (!res.data.ok) {
+          showToast(res.data.error || "Could not add lead.");
+          return;
+        }
+        showToast(res.data.inserted ? "Confirming source saved (lead itself not stored)." : "Already in database.");
+        e.target.reset();
+        await refreshState();
+      };
+
+      document.getElementById("csv-upload").onchange = async (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const text = await file.text();
+        const res = await api("/api/import/csv", { csv: text });
+        showToast(`CSV imported: ${res.data.inserted} new of ${res.data.total}.`);
+        await refreshState();
+      };
+
+      document.getElementById("config-form").onsubmit = async (e) => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        const provider = fd.get("ai_provider");
+        const model = fd.get("ai_model");
+        const nextFresh = structuredClone(state.config.freshness || {});
+        nextFresh.news = { ...(nextFresh.news || {}), daily_pull_days: Number(fd.get("daily_pull_days")), stale_after_days: Number(fd.get("stale_after_days")) };
+        nextFresh.parliament = { ...(nextFresh.parliament || {}), max_months: Number(fd.get("parliament_months")) };
+        const nextAi = { ...(state.config.ai || {}), provider };
+        if (provider === "ollama") nextAi.ollama_model = model;
+        else nextAi.gemini_model = model;
+
+        await api("/api/config/save", {
+          freshness: nextFresh,
+          ai: nextAi,
+          cities_text: fd.get("cities_text"),
+        });
+        showToast("Pipeline settings saved to config.yaml.");
+        await refreshState();
+      };
+    }
+
+    // Card actions
+    window.approveCard = async (id) => {
+      const res = await api("/api/candidate/approve", { id });
+      const banner = document.getElementById("publish-banner");
+      if (res.status !== 200 || !res.data.ok) {
+        banner.classList.remove("hidden");
+        banner.innerHTML = `<div class="card" style="border-color:var(--money);background:var(--money-tint);color:var(--money);padding:12px 16px;">
+          <strong>Approve failed:</strong> ${esc(res.data.error || "Unknown error")}
+        </div>`;
+        showToast("Approve failed!");
+        return;
+      }
+      banner.classList.remove("hidden");
+      banner.innerHTML = `<div class="card row between" style="border-color:var(--marigold);background:var(--surface);padding:12px 16px;">
+        <div><strong>Approved, not published yet</strong> (${res.data.unpublished_count ?? 1} waiting to go live). Click Publish to write <code>data/live/problems.json</code>.</div>
+        <button class="primary" type="button" onclick="doPublish()">Publish live JSON now</button>
+      </div>`;
+      showToast("Approved, not published yet. Click Publish!");
+      await refreshState();
+    };
+    window.startEdit = (id) => { editingId = id; renderReview(); };
+    window.cancelEdit = () => { editingId = null; renderReview(); };
+    window.rejectCard = async (id) => {
+      const reason = document.getElementById("rej-" + id)?.value || "not fixable by software";
+      await api("/api/candidate/reject", { id, reason });
+      showToast(`Rejected (${reason}). Reason saved.`);
+      await refreshState();
+    };
+    window.mergeCard = async (id) => {
+      const targetId = document.getElementById("mrg-" + id)?.value;
+      if (!targetId) { showToast("Pick a target card to merge into."); return; }
+      await api("/api/candidate/merge", { source_id: id, target_id: targetId });
+      showToast("Merged sources into existing card.");
+      await refreshState();
+    };
+    window.changeLiveStatus = async (id, problem_status) => {
+      await api("/api/live/status", { id, problem_status });
+      showToast(`Status updated to ${problem_status}.`);
+      await refreshState();
+    };
+    window.archiveStale = async (id) => {
+      await api("/api/live/archive", { id });
+      showToast("Archived as stale.");
+      await refreshState();
+    };
+    window.resolveSuggestion = async (id, action) => {
+      await api("/api/suggestion/resolve", { id, action });
+      showToast(action === "confirm" ? "Suggestion confirmed." : "Suggestion dismissed.");
+      await refreshState();
+    };
+    window.resolveWatch = async (id, action) => {
+      await api("/api/watch/resolve", { id, action });
+      showToast(action === "still_problem" ? "Confirmed still a problem (human date updated)." : "Dismissed.");
+      await refreshState();
+    };
+    window.resolveWatchFixedByOthers = async (id) => {
+      const proof_url = prompt("Paste the proof link showing this was fixed by others (required):");
+      if (!proof_url || !proof_url.trim()) return;
+      const note = prompt("Short calm note on how it was solved:", "Solved independently by the local department.") || "";
+      await api("/api/watch/resolve", { id, action: "fixed_by_others", proof_url: proof_url.trim(), note: note.trim() });
+      showToast("Marked 'Fixed by others'. Click Publish when ready.");
+      await refreshState();
+    };
+    window.askLocalChecker = async (id) => {
+      await api("/api/watch/ask-checker", { id });
+      showToast("Recorded local checker to-do: 'Is this still a problem?'");
+      await refreshState();
+    };
+    window.logCheckerAnswer = async (id) => {
+      const answer = document.getElementById("chk-ans-" + id)?.value?.trim();
+      if (!answer) { showToast("Enter the checker's answer first."); return; }
+      await api("/api/watch/log-checker-answer", { id, answer });
+      showToast("Checker answer and date logged.");
+      await refreshState();
+    };
+    window.toggleSource = async (id, enabled) => {
+      await api("/api/sources/toggle", { id, enabled });
+      showToast(`Source ${enabled ? "enabled" : "disabled"}.`);
+      await refreshState();
+    };
+    window.runNow = async (scope) => {
+      showToast(`Running ${scope}...`);
+      const res = await api("/api/sources/run", { scope });
+      const out = document.getElementById("run-output");
+      if (out) { out.textContent = res.data.output || "Done"; out.classList.remove("hidden"); }
+      showToast(res.data.ok ? "Pipeline run finished." : "Pipeline run finished with warnings.");
+      await refreshState();
+    };
+
+    // Keyboard shortcuts on Screen 1 Review
+    window.addEventListener("keydown", (e) => {
+      if (activeScreen !== "review" || !state?.pending?.length || editingId) return;
+      const tag = (e.target.tagName || "").toLowerCase();
+      if (tag === "input" || tag === "textarea" || tag === "select") return;
+      const current = state.pending[selectedIndex];
+      if (!current) return;
+      const k = e.key.toLowerCase();
+      if (k === "j") { selectedIndex = Math.min(state.pending.length - 1, selectedIndex + 1); renderReview(); }
+      else if (k === "k") { selectedIndex = Math.max(0, selectedIndex - 1); renderReview(); }
+      else if (k === "a") { approveCard(current.id); }
+      else if (k === "e") { startEdit(current.id); }
+      else if (k === "r") { rejectCard(current.id); }
+      else if (k === "m") { document.getElementById("mrg-" + current.id)?.focus(); }
+    });
+
+    boot();
+  </script>
+</body>
+</html>

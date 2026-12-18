@@ -1,0 +1,52 @@
+[
+  {
+    "id": "dev-demo-01",
+    "slug": "dev-demo-water-alerts",
+    "title": "Dev fixture: Area water supply timings change without notice",
+    "summary": "Local development fixture shown only when ?demo=1 is passed in development mode.",
+    "topic": "City services",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "status": "Spotted",
+    "whoPays": "Funder wanted",
+    "fundingAmount": 0,
+    "fundersCount": 0,
+    "meTooCount": 0,
+    "oneLineIdea": "Ward-wise SMS and WhatsApp water timing alerts",
+    "brief": {
+      "fullPlan": "Dev-only fixture plan.",
+      "localNotes": "Dev-only fixture notes."
+    },
+    "whatCountsAsFixed": [
+      "Residents receive schedule updates on time.",
+      "Ward staff can update timings in under 1 minute.",
+      "Runs reliably for 30 days."
+    ],
+    "sources": [
+      {
+        "id": "dev-src-1",
+        "type": "news",
+        "title": "Example dev fixture source",
+        "publisher": "Dev Fixture",
+        "date": "2026-12-12",
+        "url": "https://example.com/dev-fixture",
+        "finalUrl": "https://example.com/dev-fixture",
+        "linkOk": true
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-dev-1",
+        "status": "Spotted",
+        "date": "2026-12-12",
+        "note": "Dev fixture."
+      }
+    ],
+    "steps": [],
+    "verified": true,
+    "sensitive": false,
+    "approvedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "createdAt": "2026-12-12"
+  }
+]

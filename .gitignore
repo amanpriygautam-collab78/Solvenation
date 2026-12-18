@@ -1,0 +1,38 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/.next-dev/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local
+.env
+solvenation-pipeline/.env
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# python & local pipeline runtime
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+solvenation-pipeline/logs/
+solvenation-pipeline/backups/
+data/live/held.json
+data/live/local_queues/
+

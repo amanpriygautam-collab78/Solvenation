@@ -1,0 +1,580 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="light"] {
+  --color-bg: #F4F0E7;
+  --color-surface: #FBF9F4;
+  --color-raised: #FBF9F4;
+  --color-sunken: #ECE6D9;
+  --color-border: #DCD5C7;
+  --color-border-strong: #C4BBA8;
+  --color-text: #1B1A17;
+  --color-text-2: #5E5A50;
+  --color-text-3: #6F6A5E;
+  --color-primary: #2E5E4E;
+  --color-primary-hover: #244C3F;
+  --color-primary-tint: #E1EAE2;
+  --color-on-primary: #F4F0E7;
+  --color-money: #A84A2A;
+  --color-money-tint: #F1DDD2;
+  --color-sun: #D8A33C;
+
+  /* Sticker colours (always fills with on-sticker dark text on top) */
+  --color-sticker-marigold: #F2B33D;
+  --color-sticker-hibiscus: #E85D75;
+  --color-sticker-lime: #B9D86B;
+  --color-sticker-sky: #A9D3E8;
+  --color-sticker-lavender: #CDB9E8;
+  --color-sticker-peach: #F8CBB0;
+  --color-on-sticker: #1B1A17;
+}
+
+.dark,
+[data-theme="dark"] {
+  --color-bg: #121411;
+  --color-surface: #1A1D19;
+  --color-raised: #232721;
+  --color-sunken: #0E100D;
+  --color-border: #2E332B;
+  --color-border-strong: #434A3F;
+  --color-text: #F1EDE3;
+  --color-text-2: #B8B2A3;
+  --color-text-3: #8F8A7C;
+  --color-primary: #8FBFA9;
+  --color-primary-hover: #A6D0BC;
+  --color-primary-tint: #1F2E27;
+  --color-on-primary: #121411;
+  --color-money: #E07B58;
+  --color-money-tint: #33211A;
+  --color-sun: #D8A33C;
+
+  /* Sticker colours (dark mode) */
+  --color-sticker-marigold: #E5A732;
+  --color-sticker-hibiscus: #F07A8F;
+  --color-sticker-lime: #A8C95A;
+  --color-sticker-sky: #8FC0D8;
+  --color-sticker-lavender: #B8A2DA;
+  --color-sticker-peach: #EBB596;
+  --color-on-sticker: #121411;
+}
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-raised: var(--color-raised);
+  --color-sunken: var(--color-sunken);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+  --color-text: var(--color-text);
+  --color-text-2: var(--color-text-2);
+  --color-text-3: var(--color-text-3);
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-tint: var(--color-primary-tint);
+  --color-on-primary: var(--color-on-primary);
+  --color-money: var(--color-money);
+  --color-money-tint: var(--color-money-tint);
+  --color-sun: var(--color-sun);
+
+  --color-sticker-marigold: var(--color-sticker-marigold);
+  --color-sticker-hibiscus: var(--color-sticker-hibiscus);
+  --color-sticker-lime: var(--color-sticker-lime);
+  --color-sticker-sky: var(--color-sticker-sky);
+  --color-sticker-lavender: var(--color-sticker-lavender);
+  --color-sticker-peach: var(--color-sticker-peach);
+  --color-on-sticker: var(--color-on-sticker);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --radius-card: 1rem;
+}
+
+html {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: 16px;
+}
+
+/* Prevents a 1-frame flash of page content before SplashScreen hydrates on first visit */
+html[data-splash="show"] .splash-ready-gate {
+  opacity: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Visible focus rings for keyboard navigation */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Chunky tactile button edge (hard 3px bottom edge that presses down on click) */
+.btn-chunky {
+  border-bottom-width: 3px;
+  transition: transform 90ms ease-out;
+}
+
+.btn-chunky:active {
+  transform: translateY(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-chunky {
+    transition: none;
+  }
+  .btn-chunky:active {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   Splash screen choreography (transform, opacity, SVG stroke-dashoffset only)
+   ========================================================================== */
+
+@keyframes splash-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes splash-node-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.24);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splash-leaf-bounce {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes splash-sun-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-28px) scale(0.75);
+  }
+  48% {
+    opacity: 1;
+    transform: translateY(3px) scale(1.05);
+  }
+  74% {
+    opacity: 1;
+    transform: translateY(-5px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes splash-word-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes splash-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes splash-rule-grow {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes splash-exit {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+}
+
+@keyframes splash-reduced-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes splash-reduced-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.splash-ring {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: splash-draw 700ms cubic-bezier(0.22, 1, 0.36, 1) 0ms forwards;
+}
+
+.splash-leaf-outline {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: splash-draw 700ms cubic-bezier(0.22, 1, 0.36, 1) 300ms forwards;
+}
+
+.splash-stem {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: splash-draw 700ms cubic-bezier(0.22, 1, 0.36, 1) 300ms forwards;
+}
+
+.splash-vein {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation-name: splash-draw;
+  animation-duration: 200ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: forwards;
+}
+
+.splash-node {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation-name: splash-node-pop;
+  animation-duration: 160ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: forwards;
+}
+
+.splash-leaf-bounce {
+  transform-box: view-box;
+  transform-origin: 340px 110px;
+  animation: splash-leaf-bounce 200ms cubic-bezier(0.22, 1, 0.36, 1) 1500ms forwards;
+}
+
+.splash-sun {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: splash-sun-drop 400ms cubic-bezier(0.22, 1, 0.36, 1) 1700ms forwards;
+}
+
+.splash-word-sol {
+  opacity: 0;
+  animation: splash-word-up 480ms cubic-bezier(0.22, 1, 0.36, 1) 1900ms forwards;
+}
+
+.splash-word-venation {
+  opacity: 0;
+  animation: splash-word-up 480ms cubic-bezier(0.22, 1, 0.36, 1) 2020ms forwards;
+}
+
+.splash-tagline {
+  opacity: 0;
+  animation: splash-fade-in 400ms cubic-bezier(0.22, 1, 0.36, 1) 2400ms forwards;
+}
+
+.splash-rule-left {
+  opacity: 0;
+  transform-origin: right center;
+  animation: splash-rule-grow 400ms cubic-bezier(0.22, 1, 0.36, 1) 2400ms forwards;
+}
+
+.splash-rule-right {
+  opacity: 0;
+  transform-origin: left center;
+  animation: splash-rule-grow 400ms cubic-bezier(0.22, 1, 0.36, 1) 2400ms forwards;
+}
+
+.splash-overlay-exit {
+  animation: splash-exit 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.splash-reduced-enter {
+  opacity: 0;
+  animation: splash-reduced-in 300ms ease-out forwards;
+}
+
+.splash-reduced-exit {
+  animation: splash-reduced-out 300ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-ring,
+  .splash-leaf-outline,
+  .splash-stem,
+  .splash-vein {
+    animation: none;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+
+  .splash-node,
+  .splash-sun,
+  .splash-word-sol,
+  .splash-word-venation,
+  .splash-tagline,
+  .splash-rule-left,
+  .splash-rule-right {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .splash-leaf-bounce {
+    animation: none;
+    transform: none;
+  }
+
+  .splash-overlay-exit {
+    animation: splash-reduced-out 300ms ease-out forwards;
+  }
+}
+
+/* Sticker reaction pop & flat paper confetti (transform + opacity only) */
+@keyframes sticker-pop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.22);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx, 0px), var(--dy, 80px)) rotate(var(--rot, 120deg));
+  }
+}
+
+.animate-sticker-pop {
+  animation: sticker-pop 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-confetti-piece {
+  animation: confetti-fall 900ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sticker-pop,
+  .animate-confetti-piece {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   Paint Theme Switch (View Transitions API + 300ms fallback)
+   ========================================================================== */
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9998;
+}
+
+html.theme-fade-fallback,
+html.theme-fade-fallback body {
+  transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease;
+}
+
+/* ==========================================================================
+   Premium Cursor (desktop fine pointer only; transform + opacity only)
+   ========================================================================== */
+
+@media (pointer: fine) and (hover: hover) {
+  html.custom-cursor-active,
+  html.custom-cursor-active a,
+  html.custom-cursor-active button,
+  html.custom-cursor-active summary,
+  html.custom-cursor-active [role="button"] {
+    cursor: none !important;
+  }
+
+  html.custom-cursor-active input,
+  html.custom-cursor-active textarea,
+  html.custom-cursor-active select,
+  html.custom-cursor-active [contenteditable="true"] {
+    cursor: auto !important;
+  }
+}
+
+.premium-cursor-dot {
+  width: 7px;
+  height: 7px;
+  transition: opacity 140ms ease, width 140ms ease, height 140ms ease, border-radius 140ms ease;
+}
+
+.premium-cursor-dot[data-mode="text"] {
+  width: 2px;
+  height: 20px;
+  border-radius: 2px;
+}
+
+.premium-cursor-dot[data-mode="card"],
+.premium-cursor-dot[data-mode="source"],
+.premium-cursor-dot[data-mode="grab"] {
+  opacity: 0 !important;
+}
+
+.premium-cursor-ring {
+  width: 34px;
+  height: 34px;
+  background-color: transparent;
+  transition:
+    opacity 160ms ease,
+    width 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 160ms ease;
+}
+
+.premium-cursor-ring[data-mode="interactive"] {
+  width: 48px;
+  height: 48px;
+  background-color: color-mix(in srgb, var(--color-primary-tint) 55%, transparent);
+}
+
+.premium-cursor-ring[data-mode="card"],
+.premium-cursor-ring[data-mode="source"],
+.premium-cursor-ring[data-mode="grab"] {
+  width: 56px;
+  height: 30px;
+  background-color: var(--color-surface);
+}
+
+.premium-cursor-ring[data-mode="text"] {
+  opacity: 0 !important;
+}
+
+@keyframes cursor-ripple-out {
+  0% {
+    opacity: 0.55;
+    transform: translate3d(0, 0, 0) scale(0.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(1.9);
+  }
+}
+
+.cursor-ripple-run {
+  animation: cursor-ripple-out 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Background Music Equalizer Bars (transform only) */
+@keyframes eq-bar-bounce {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom center;
+  animation: eq-bar-bounce 780ms ease-in-out infinite;
+}
+
+.eq-bar-2 {
+  animation-delay: 180ms;
+  animation-duration: 640ms;
+}
+
+.eq-bar-3 {
+  animation-delay: 340ms;
+  animation-duration: 860ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-ripple-run,
+  .eq-bar {
+    animation: none;
+  }
+}
+
+/* Clean print styles for receipts and one-page impact reports */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  html {
+    background: #FBF9F4 !important;
+    color: #1B1A17 !important;
+  }
+
+  .print-sheet {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}

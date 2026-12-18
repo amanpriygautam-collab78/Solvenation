@@ -1,0 +1,13 @@
+# Secrets (never commit!)
+.env
+
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local SQLite database & temporary exports
+*.db
+*.db-journal
+logs/

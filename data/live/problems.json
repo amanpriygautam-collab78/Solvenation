@@ -1,0 +1,1662 @@
+[
+  {
+    "id": "live-9a663378",
+    "slug": "c-dac-extends-its-key-ai-compute-tender-again-amid-demand-concer",
+    "title": "C-DAC extends its key AI compute tender again amid demand concerns",
+    "summary": "C-DAC extends its key AI compute tender again amid demand concerns The Economic Times",
+    "topic": "City services",
+    "city": "Not specified in sources",
+    "state": "India",
+    "status": "Spotted",
+    "whoPays": "Funder wanted",
+    "oneLineIdea": "Resident reporting web app with ward status board",
+    "brief": {
+      "fullPlan": "Build a small paid prototype first for: Resident reporting web app with ward status board. Grounded strictly in the cited public sources.",
+      "localNotes": "Target area: India, India. Verify details with a local checker before publishing."
+    },
+    "whatCountsAsFixed": [
+      "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+      "Public status or alerts update accurately with clear timestamps.",
+      "Runs reliably for 30 days with real local users and checker sign-off."
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "type": "tender",
+        "title": "C-DAC extends its key AI compute tender again amid demand concerns",
+        "outlet": "The Economic Times",
+        "publisher": "The Economic Times",
+        "date": "2026-12-16T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbGlqQjlabkg3T3JVM1I2bWhFaTZSMURBTnBsVFFuNGRGM1pGX0t1YmxZaS15WnNnTmp4OGUzbEkwMXdxb3dhQThJV0tKM3h6dFNuVjFCU2pBZnR3RVRkR05RZFhid1BwektKSmhrNUxiM3FwR1U3ejQwUkNJQ3JiemJ0eUhZWGd6YkV3dU9XUFNOWUxFQXhWQXdSZzJvaVZMcFh5RmliZ09xSDNsMy1jb0hIcDRLY29uNFdEaGJoQ2ctVnA3OWhWT0l3N2NTNldVcThKeEVQVGUzSllGM0ZYMFljc9IB6AFBVV95cUxPVXVGZkVnSk82ejMtVTBNUWoyVk5mZUNjZHRTaTZIZHd6NGpralpSYklodXNuZzQzQk9hbk9TbHByRmRmWE1wQlhKeTJhQnBvSFVIVG5aanZXcUx3dnBHZTJMeTNISm1xS1NvRndLWlNWZ2NwMVFvS0VMR09NamVMOERENGFLVWh0bjllZzlfN1pJT01SS3pFOGhuRWl3aVZEalZkQ0ZmbC12WFpEWlRrRm1UbHNwLXI2eHBUWjRHRzF3U0hjd3FzV1dHTlpEa2gwY3dTZFFyNEVmcnBZQmFpUjVXanA3bkFt?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbGlqQjlabkg3T3JVM1I2bWhFaTZSMURBTnBsVFFuNGRGM1pGX0t1YmxZaS15WnNnTmp4OGUzbEkwMXdxb3dhQThJV0tKM3h6dFNuVjFCU2pBZnR3RVRkR05RZFhid1BwektKSmhrNUxiM3FwR1U3ejQwUkNJQ3JiemJ0eUhZWGd6YkV3dU9XUFNOWUxFQXhWQXdSZzJvaVZMcFh5RmliZ09xSDNsMy1jb0hIcDRLY29uNFdEaGJoQ2ctVnA3OWhWT0l3N2NTNldVcThKeEVQVGUzSllGM0ZYMFljc9IB6AFBVV95cUxPVXVGZkVnSk82ejMtVTBNUWoyVk5mZUNjZHRTaTZIZHd6NGpralpSYklodXNuZzQzQk9hbk9TbHByRmRmWE1wQlhKeTJhQnBvSFVIVG5aanZXcUx3dnBHZTJMeTNISm1xS1NvRndLWlNWZ2NwMVFvS0VMR09NamVMOERENGFLVWh0bjllZzlfN1pJT01SS3pFOGhuRWl3aVZEalZkQ0ZmbC12WFpEWlRrRm1UbHNwLXI2eHBUWjRHRzF3U0hjd3FzV1dHTlpEa2gwY3dTZFFyNEVmcnBZQmFpUjVXanA3bkFt?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:07:58Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-live-9a663378-1",
+        "status": "Spotted",
+        "date": "2026-12-17T11:40:43Z",
+        "note": "Spotted from verified public sources."
+      }
+    ],
+    "verified": true,
+    "sensitive": false,
+    "reviewStatus": "human_checked",
+    "publishedAt": "2026-12-18T17:07:58Z",
+    "pausedReason": null,
+    "approvedAt": "2026-12-18T06:46:00Z",
+    "checkedAt": "2026-12-18T17:07:58Z",
+    "watchState": "open",
+    "watchEvidence": [],
+    "createdAt": "2026-12-17T11:40:43Z",
+    "whatCouldBeBuilt": {
+      "solutionName": "Resident reporting web app with ward status board",
+      "whatItIs": [
+        {
+          "text": "Public sources report: C-DAC extends its key AI compute tender again amid demand concerns The Economic Times",
+          "basis": "from_sources"
+        },
+        {
+          "text": "A lightweight open-source resident reporting web app with ward status board designed for low-bandwidth Android phones and plain-language local use.",
+          "basis": "suggestion"
+        }
+      ],
+      "whoUsesIt": {
+        "affectedPeople": [
+          {
+            "text": "Residents, citizens, or local stakeholders directly affected by the issue reported in the cited sources.",
+            "basis": "from_sources"
+          }
+        ],
+        "operators": [
+          {
+            "text": "Public department staff, ward/district coordinators, or civic NGO operators who publish updates.",
+            "basis": "suggestion"
+          }
+        ]
+      },
+      "keyFeatures": [
+        {
+          "text": "Mobile-first status page showing current updates with clear IST timestamps.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Simple intake form or structured submission log with zero personal data published publicly.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Plain-language local interface (English plus local Indian language support).",
+          "basis": "suggestion"
+        },
+        {
+          "text": "CSV / JSON open export so public offices and local checkers can audit progress.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Source-linked public status history showing when each item was last checked.",
+          "basis": "suggestion"
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": 1,
+          "text": "Affected user opens the lightweight web link on their phone (no heavy app install required).",
+          "basis": "suggestion"
+        },
+        {
+          "step": 2,
+          "text": "User views the latest verified status or submits a structured update for their area.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 3,
+          "text": "Operator desk reviews incoming entries in a clean, calm queue.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 4,
+          "text": "Public status board updates automatically with a clear timestamp and source note.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 5,
+          "text": "Local checkers verify real-world accuracy over a 30-day trial period.",
+          "basis": "suggestion"
+        }
+      ],
+      "dataNeeded": [
+        {
+          "text": "unknown — no specific open dataset or public API is named in the cited sources",
+          "basis": "from_sources"
+        }
+      ],
+      "suggestedStack": [
+        {
+          "text": "Next.js + TypeScript + Tailwind CSS (free, open-source web frontend)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "SQLite or PostgreSQL (free, open-source database)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Python FastAPI or Next.js API routes (free, open-source backend)",
+          "basis": "suggestion"
+        }
+      ],
+      "firstVersionScope": {
+        "inV1": [
+          {
+            "text": "Core public lookup/status view and basic operator update form.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Mobile-friendly layout and plain-language labels.",
+            "basis": "suggestion"
+          }
+        ],
+        "outOfV1": [
+          {
+            "text": "Native iOS/Android app store builds.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Complex third-party ERP integrations not confirmed in the sources.",
+            "basis": "suggestion"
+          }
+        ],
+        "targetWeeks": "4-6 weeks (estimate)"
+      },
+      "risksAndLimits": {
+        "privacy": {
+          "text": "Must never publish personal names, phone numbers, or private addresses collected in reports.",
+          "basis": "suggestion"
+        },
+        "adoption": {
+          "text": "Will stall if the responsible local office does not update statuses regularly.",
+          "basis": "suggestion"
+        },
+        "accuracy": {
+          "text": "Requires periodic human checks against official notices so stale data is not mistaken for live truth.",
+          "basis": "suggestion"
+        }
+      },
+      "existingTools": [
+        {
+          "text": "None confirmed live in the already-fixed watcher check (gap: no verified public tool found for this specific workflow yet).",
+          "basis": "from_sources"
+        }
+      ],
+      "successMeasures": [
+        {
+          "text": "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Public status or alerts update accurately with clear timestamps.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Runs reliably for 30 days with real local users and checker sign-off.",
+          "basis": "from_sources"
+        }
+      ],
+      "effortWeeks": "4-6 weeks (estimate)",
+      "assumptions": [
+        {
+          "text": "Assumes an institutional partner or civic group is willing to keep status data updated after launch.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Assumes most end users access the tool on everyday Android smartphones over mobile data.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Full article text could not be read directly (aggregator redirect, paywall, or robots.txt); brief is grounded in headline/snippet only.",
+          "basis": "from_sources"
+        }
+      ],
+      "confidence": "low"
+    },
+    "location": {
+      "text": "Not specified in sources",
+      "level": null,
+      "sourceUrl": null
+    },
+    "officialContact": null
+  },
+  {
+    "id": "live-ef732171",
+    "slug": "meity-sets-up-ignite-incubation-centre-in-dehradun-to-support-ai",
+    "title": "MeitY sets up IGNITE incubation centre in Dehradun to support AI, IoT and automation startups",
+    "summary": "MeitY sets up IGNITE incubation centre in Dehradun to support AI, IoT and automation startups Zee Business",
+    "topic": "Safety and transparency",
+    "city": "Not specified in sources",
+    "state": "India",
+    "status": "Many are facing this",
+    "whoPays": "Funder wanted",
+    "oneLineIdea": "Public data dashboard with plain charts and question log",
+    "brief": {
+      "fullPlan": "Build a small paid prototype first for: Public data dashboard with plain charts and question log. Grounded strictly in the cited public sources.",
+      "localNotes": "Target area: India, India. Verify details with a local checker before publishing."
+    },
+    "whatCountsAsFixed": [
+      "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+      "Public status or alerts update accurately with clear timestamps.",
+      "Runs reliably for 30 days with real local users and checker sign-off."
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "type": "challenge",
+        "title": "MeitY sets up IGNITE incubation centre in Dehradun to support AI, IoT and automation startups",
+        "outlet": "Zee Business",
+        "publisher": "Zee Business",
+        "date": "2026-12-16T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX2VXRmZmMHEwNGhlSkNuV01RVUtkQzZlRkFmZkNPaDFHOHRzWGl6MU9NVWJaMVZnd1VGY1RkWkpLcnpzSEQ1LVVfQW5VeXR3YzFiWTFwWlY1TWFMaV9wZXFmc3hyeE41UXBZR3dVbW0tNGxtQmh0d1B5cDAtdTd1eUZuSGJzZTItOFR0OTNGNXZicmtydDB5U0VKTmtRRDhTeUw1LURjanhSTDlyS3J4cTZYLXpVbDRQazQweUlLeXZueV84c0ZxZ1FsVVJTRHdNd0E?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX2VXRmZmMHEwNGhlSkNuV01RVUtkQzZlRkFmZkNPaDFHOHRzWGl6MU9NVWJaMVZnd1VGY1RkWkpLcnpzSEQ1LVVfQW5VeXR3YzFiWTFwWlY1TWFMaV9wZXFmc3hyeE41UXBZR3dVbW0tNGxtQmh0d1B5cDAtdTd1eUZuSGJzZTItOFR0OTNGNXZicmtydDB5U0VKTmtRRDhTeUw1LURjanhSTDlyS3J4cTZYLXpVbDRQazQweUlLeXZueV84c0ZxZ1FsVVJTRHdNd0E?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:07:59Z"
+      },
+      {
+        "id": "src-2",
+        "type": "challenge",
+        "title": "MeitY-STPI Sets Up IGNITE Centre to Support AI and Cybersecurity Startups",
+        "outlet": "The 420.in",
+        "publisher": "The 420.in",
+        "date": "2026-12-17T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NUzNfcUNUZVRCYlR5eFlWTjc5R3BEWkZ2eFFaRFZzODNZMFJHWkZNb3FGV1hiQXBsSENEaldZUTNHUndvdS1ZdmIxeFdGNDhPZG5WdUpTNXg?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NUzNfcUNUZVRCYlR5eFlWTjc5R3BEWkZ2eFFaRFZzODNZMFJHWkZNb3FGV1hiQXBsSENEaldZUTNHUndvdS1ZdmIxeFdGNDhPZG5WdUpTNXg?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:07:59Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-live-ef732171-1",
+        "status": "Many are facing this",
+        "date": "2026-12-17T11:40:43Z",
+        "note": "Spotted from verified public sources."
+      }
+    ],
+    "verified": true,
+    "sensitive": false,
+    "reviewStatus": "human_checked",
+    "publishedAt": "2026-12-18T17:07:58Z",
+    "pausedReason": null,
+    "approvedAt": "2026-12-18T06:45:58Z",
+    "checkedAt": "2026-12-18T17:07:58Z",
+    "watchState": "open",
+    "watchEvidence": [],
+    "createdAt": "2026-12-17T11:40:43Z",
+    "whatCouldBeBuilt": {
+      "solutionName": "Public data dashboard with plain charts and question log",
+      "whatItIs": [
+        {
+          "text": "Public sources report: MeitY sets up IGNITE incubation centre in Dehradun to support AI, IoT and automation startups Zee Business",
+          "basis": "from_sources"
+        },
+        {
+          "text": "A lightweight open-source public data dashboard with plain charts and question log designed for low-bandwidth Android phones and plain-language local use.",
+          "basis": "suggestion"
+        }
+      ],
+      "whoUsesIt": {
+        "affectedPeople": [
+          {
+            "text": "Residents, citizens, or local stakeholders directly affected by the issue reported in the cited sources.",
+            "basis": "from_sources"
+          }
+        ],
+        "operators": [
+          {
+            "text": "Public department staff, ward/district coordinators, or civic NGO operators who publish updates.",
+            "basis": "suggestion"
+          }
+        ]
+      },
+      "keyFeatures": [
+        {
+          "text": "Mobile-first status page showing current updates with clear IST timestamps.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Simple intake form or structured submission log with zero personal data published publicly.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Plain-language local interface (English plus local Indian language support).",
+          "basis": "suggestion"
+        },
+        {
+          "text": "CSV / JSON open export so public offices and local checkers can audit progress.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Source-linked public status history showing when each item was last checked.",
+          "basis": "suggestion"
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": 1,
+          "text": "Affected user opens the lightweight web link on their phone (no heavy app install required).",
+          "basis": "suggestion"
+        },
+        {
+          "step": 2,
+          "text": "User views the latest verified status or submits a structured update for their area.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 3,
+          "text": "Operator desk reviews incoming entries in a clean, calm queue.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 4,
+          "text": "Public status board updates automatically with a clear timestamp and source note.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 5,
+          "text": "Local checkers verify real-world accuracy over a 30-day trial period.",
+          "basis": "suggestion"
+        }
+      ],
+      "dataNeeded": [
+        {
+          "text": "Ministry of Electronics and Information Technology (MeitY) public notices",
+          "basis": "from_sources"
+        }
+      ],
+      "suggestedStack": [
+        {
+          "text": "Next.js + TypeScript + Tailwind CSS (free, open-source web frontend)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "SQLite or PostgreSQL (free, open-source database)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Python FastAPI or Next.js API routes (free, open-source backend)",
+          "basis": "suggestion"
+        }
+      ],
+      "firstVersionScope": {
+        "inV1": [
+          {
+            "text": "Core public lookup/status view and basic operator update form.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Mobile-friendly layout and plain-language labels.",
+            "basis": "suggestion"
+          }
+        ],
+        "outOfV1": [
+          {
+            "text": "Native iOS/Android app store builds.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Complex third-party ERP integrations not confirmed in the sources.",
+            "basis": "suggestion"
+          }
+        ],
+        "targetWeeks": "4-6 weeks (estimate)"
+      },
+      "risksAndLimits": {
+        "privacy": {
+          "text": "Must never publish personal names, phone numbers, or private addresses collected in reports.",
+          "basis": "suggestion"
+        },
+        "adoption": {
+          "text": "Will stall if the responsible local office does not update statuses regularly.",
+          "basis": "suggestion"
+        },
+        "accuracy": {
+          "text": "Requires periodic human checks against official notices so stale data is not mistaken for live truth.",
+          "basis": "suggestion"
+        }
+      },
+      "existingTools": [
+        {
+          "text": "None confirmed live in the already-fixed watcher check (gap: no verified public tool found for this specific workflow yet).",
+          "basis": "from_sources"
+        }
+      ],
+      "successMeasures": [
+        {
+          "text": "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Public status or alerts update accurately with clear timestamps.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Runs reliably for 30 days with real local users and checker sign-off.",
+          "basis": "from_sources"
+        }
+      ],
+      "effortWeeks": "4-6 weeks (estimate)",
+      "assumptions": [
+        {
+          "text": "Assumes an institutional partner or civic group is willing to keep status data updated after launch.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Assumes most end users access the tool on everyday Android smartphones over mobile data.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Full article text could not be read directly (aggregator redirect, paywall, or robots.txt); brief is grounded in headline/snippet only.",
+          "basis": "from_sources"
+        }
+      ],
+      "confidence": "low"
+    },
+    "location": {
+      "text": "Not specified in sources",
+      "level": null,
+      "sourceUrl": null
+    },
+    "officialContact": null
+  },
+  {
+    "id": "live-d36d6b8f",
+    "slug": "meity-unveils-indigenous-ai-models-eka-1-dh-r-2b-and-5b-under-in",
+    "title": "MeitY unveils indigenous AI Models EKA-1, Dhīr 2B and 5B under IndiaAI mission",
+    "summary": "MeitY unveils indigenous AI Models EKA-1, Dhīr 2B and 5B under IndiaAI mission The Tribune",
+    "topic": "City services",
+    "city": "Not specified in sources",
+    "state": "India",
+    "status": "Many are facing this",
+    "whoPays": "Funder wanted",
+    "oneLineIdea": "Resident reporting web app with ward status board",
+    "brief": {
+      "fullPlan": "Build a small paid prototype first for: Resident reporting web app with ward status board. Grounded strictly in the cited public sources.",
+      "localNotes": "Target area: India, India. Verify details with a local checker before publishing."
+    },
+    "whatCountsAsFixed": [
+      "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+      "Public status or alerts update accurately with clear timestamps.",
+      "Runs reliably for 30 days with real local users and checker sign-off."
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "type": "challenge",
+        "title": "MeitY unveils indigenous AI Models EKA-1, Dhīr 2B and 5B under IndiaAI mission",
+        "outlet": "The Tribune",
+        "publisher": "The Tribune",
+        "date": "2026-11-03T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFdqQkxrY3ItSVN1VUZicDZ1TXpPLTBiOFlMMTBLR0pYa1VCSS05RmFpOHliN2RNWDE5QVRFeG40N05XMDlsYndlNUhMaUdicFNWLVNKbVBxNXBfWHRoQWxHLWw1SERDWF9GTkgwcVVFcnZtUFpmSFBzM1dfOGtUU0ZoVklUOGMzWk50UndqaTU4cGlMbVM5S1B5QWptTEt5ejRiMzEtLUxzbklJRE1wZFJNOF9Idk5haHJoVlpB0gHCAUFVX3lxTE1HNEZ6MHY0SVIzUHNuZTJZaWduUWVWREVyM3JKcGVybGJTTkRHdW9GbW1nak9SS0ptQzBSRjJwSVR6MENiU0JfeGhtTl9UNHF4enlvQ3YwWmJZWTdDNkJxNXVOaVAxZUR6U0tKS0o1bnJzb01fcFZ1THN0X1Vpb01qM2k3YVVnZDhEQjZDZjY0ZEF2cjJUU1pQR0ZlVmtzY2FHMjl2cVc2WVI3aUluTnpyUUlkMW5YOS1zZTJ4LTFUa1p3?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFdqQkxrY3ItSVN1VUZicDZ1TXpPLTBiOFlMMTBLR0pYa1VCSS05RmFpOHliN2RNWDE5QVRFeG40N05XMDlsYndlNUhMaUdicFNWLVNKbVBxNXBfWHRoQWxHLWw1SERDWF9GTkgwcVVFcnZtUFpmSFBzM1dfOGtUU0ZoVklUOGMzWk50UndqaTU4cGlMbVM5S1B5QWptTEt5ejRiMzEtLUxzbklJRE1wZFJNOF9Idk5haHJoVlpB0gHCAUFVX3lxTE1HNEZ6MHY0SVIzUHNuZTJZaWduUWVWREVyM3JKcGVybGJTTkRHdW9GbW1nak9SS0ptQzBSRjJwSVR6MENiU0JfeGhtTl9UNHF4enlvQ3YwWmJZWTdDNkJxNXVOaVAxZUR6U0tKS0o1bnJzb01fcFZ1THN0X1Vpb01qM2k3YVVnZDhEQjZDZjY0ZEF2cjJUU1pQR0ZlVmtzY2FHMjl2cVc2WVI3aUluTnpyUUlkMW5YOS1zZTJ4LTFUa1p3?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:00Z"
+      },
+      {
+        "id": "src-2",
+        "type": "challenge",
+        "title": "Govt launches indigenous Chariot-1 AI models under IndiaAI Mission",
+        "outlet": "Telangana Today",
+        "publisher": "Telangana Today",
+        "date": "2026-11-26T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDhRc1lIeUR4TUFnb2tkRUlCSzA2SFZ0ekxrbmpoTDNWeV9MMk95U0xWZVdmZDBiWnJod0pVU2NrVDRWSDE2ZXREY19jcnd3dFFDRWhYN3ZVbmJVTURScnpPUWRDUGRua04yTjlKcWJOd2NYX2RnVnF0bkZ5WWV2aWV2ZVBIX0ppUHc?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDhRc1lIeUR4TUFnb2tkRUlCSzA2SFZ0ekxrbmpoTDNWeV9MMk95U0xWZVdmZDBiWnJod0pVU2NrVDRWSDE2ZXREY19jcnd3dFFDRWhYN3ZVbmJVTURScnpPUWRDUGRua04yTjlKcWJOd2NYX2RnVnF0bkZ5WWV2aWV2ZVBIX0ppUHc?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:00Z"
+      },
+      {
+        "id": "src-3",
+        "type": "challenge",
+        "title": "IndiaAI Mission launches three indigenous AI models for key sectors",
+        "outlet": "TechGig",
+        "publisher": "TechGig",
+        "date": "2026-11-05T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hpNW9vVmFFX0FCS0dyNFN3Q3JDX1Zsb3ZWbE1lc0U1TnRkSlVpdzVoR2RVM1FDUEl5NVhZTjU3d2trT2xXbVdvblA1WlVheXFhR0ZrdURGaWxFT0tTU0VHeFhfMTF6Q0pQV2RWa1YzdjB5aHpGVHVuaGRoSDF5aXZGVXBYQjVRSEtfWWx6VEdueE9GOGtjVmVENFlYZE5XUXNrYm1SbnPSAa4BQVVfeXFMT1JhZEstSUVGTndvS1dCcFVnRHp6dmV1RjA1b1hXWGh3MThZNUNjR1JQeHRtelNiOWNnc2pxVzRYYlBfallaSXV0blRGRHZiYmVsemU3Q3l3S2VFdF8xYmpMU2ZtSmtjTHZiX1VEUTlBaTFJM0R3WUZOYjVvLU12Y3RLRXdja1RCQmRPV3RQYUpIOU9oM1JHbmhaLXFjZ1hYdGcwaU5UY1czZEdIamJn?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hpNW9vVmFFX0FCS0dyNFN3Q3JDX1Zsb3ZWbE1lc0U1TnRkSlVpdzVoR2RVM1FDUEl5NVhZTjU3d2trT2xXbVdvblA1WlVheXFhR0ZrdURGaWxFT0tTU0VHeFhfMTF6Q0pQV2RWa1YzdjB5aHpGVHVuaGRoSDF5aXZGVXBYQjVRSEtfWWx6VEdueE9GOGtjVmVENFlYZE5XUXNrYm1SbnPSAa4BQVVfeXFMT1JhZEstSUVGTndvS1dCcFVnRHp6dmV1RjA1b1hXWGh3MThZNUNjR1JQeHRtelNiOWNnc2pxVzRYYlBfallaSXV0blRGRHZiYmVsemU3Q3l3S2VFdF8xYmpMU2ZtSmtjTHZiX1VEUTlBaTFJM0R3WUZOYjVvLU12Y3RLRXdja1RCQmRPV3RQYUpIOU9oM1JHbmhaLXFjZ1hYdGcwaU5UY1czZEdIamJn?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:01Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-live-d36d6b8f-1",
+        "status": "Many are facing this",
+        "date": "2026-12-17T11:40:43Z",
+        "note": "Spotted from verified public sources."
+      }
+    ],
+    "verified": true,
+    "sensitive": false,
+    "reviewStatus": "human_checked",
+    "publishedAt": "2026-12-18T17:07:58Z",
+    "pausedReason": null,
+    "approvedAt": "2026-12-18T06:45:57Z",
+    "checkedAt": "2026-12-18T17:07:58Z",
+    "watchState": "open",
+    "watchEvidence": [],
+    "createdAt": "2026-12-17T11:40:43Z",
+    "whatCouldBeBuilt": {
+      "solutionName": "Resident reporting web app with ward status board",
+      "whatItIs": [
+        {
+          "text": "Public sources report: MeitY unveils indigenous AI Models EKA-1, Dhīr 2B and 5B under IndiaAI mission The Tribune",
+          "basis": "from_sources"
+        },
+        {
+          "text": "A lightweight open-source resident reporting web app with ward status board designed for low-bandwidth Android phones and plain-language local use.",
+          "basis": "suggestion"
+        }
+      ],
+      "whoUsesIt": {
+        "affectedPeople": [
+          {
+            "text": "Residents, citizens, or local stakeholders directly affected by the issue reported in the cited sources.",
+            "basis": "from_sources"
+          }
+        ],
+        "operators": [
+          {
+            "text": "Public department staff, ward/district coordinators, or civic NGO operators who publish updates.",
+            "basis": "suggestion"
+          }
+        ]
+      },
+      "keyFeatures": [
+        {
+          "text": "Mobile-first status page showing current updates with clear IST timestamps.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Simple intake form or structured submission log with zero personal data published publicly.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Plain-language local interface (English plus local Indian language support).",
+          "basis": "suggestion"
+        },
+        {
+          "text": "CSV / JSON open export so public offices and local checkers can audit progress.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Source-linked public status history showing when each item was last checked.",
+          "basis": "suggestion"
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": 1,
+          "text": "Affected user opens the lightweight web link on their phone (no heavy app install required).",
+          "basis": "suggestion"
+        },
+        {
+          "step": 2,
+          "text": "User views the latest verified status or submits a structured update for their area.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 3,
+          "text": "Operator desk reviews incoming entries in a clean, calm queue.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 4,
+          "text": "Public status board updates automatically with a clear timestamp and source note.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 5,
+          "text": "Local checkers verify real-world accuracy over a 30-day trial period.",
+          "basis": "suggestion"
+        }
+      ],
+      "dataNeeded": [
+        {
+          "text": "MeitY IndiaAI Mission public releases",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Ministry of Electronics and Information Technology (MeitY) public notices",
+          "basis": "from_sources"
+        }
+      ],
+      "suggestedStack": [
+        {
+          "text": "Next.js + TypeScript + Tailwind CSS (free, open-source web frontend)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "SQLite or PostgreSQL (free, open-source database)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Python FastAPI or Next.js API routes (free, open-source backend)",
+          "basis": "suggestion"
+        }
+      ],
+      "firstVersionScope": {
+        "inV1": [
+          {
+            "text": "Core public lookup/status view and basic operator update form.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Mobile-friendly layout and plain-language labels.",
+            "basis": "suggestion"
+          }
+        ],
+        "outOfV1": [
+          {
+            "text": "Native iOS/Android app store builds.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Complex third-party ERP integrations not confirmed in the sources.",
+            "basis": "suggestion"
+          }
+        ],
+        "targetWeeks": "4-6 weeks (estimate)"
+      },
+      "risksAndLimits": {
+        "privacy": {
+          "text": "Must never publish personal names, phone numbers, or private addresses collected in reports.",
+          "basis": "suggestion"
+        },
+        "adoption": {
+          "text": "Will stall if the responsible local office does not update statuses regularly.",
+          "basis": "suggestion"
+        },
+        "accuracy": {
+          "text": "Requires periodic human checks against official notices so stale data is not mistaken for live truth.",
+          "basis": "suggestion"
+        }
+      },
+      "existingTools": [
+        {
+          "text": "None confirmed live in the already-fixed watcher check (gap: no verified public tool found for this specific workflow yet).",
+          "basis": "from_sources"
+        }
+      ],
+      "successMeasures": [
+        {
+          "text": "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Public status or alerts update accurately with clear timestamps.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Runs reliably for 30 days with real local users and checker sign-off.",
+          "basis": "from_sources"
+        }
+      ],
+      "effortWeeks": "4-6 weeks (estimate)",
+      "assumptions": [
+        {
+          "text": "Assumes an institutional partner or civic group is willing to keep status data updated after launch.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Assumes most end users access the tool on everyday Android smartphones over mobile data.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Full article text could not be read directly (aggregator redirect, paywall, or robots.txt); brief is grounded in headline/snippet only.",
+          "basis": "from_sources"
+        }
+      ],
+      "confidence": "low"
+    },
+    "location": {
+      "text": "Not specified in sources",
+      "level": null,
+      "sourceUrl": null
+    },
+    "officialContact": null
+  },
+  {
+    "id": "live-bc2a24cd",
+    "slug": "supreme-court-seclink-dharavi-adani-tender-challenge-dismissed",
+    "title": "Supreme Court: Seclink Dharavi Adani Tender Challenge Dismissed",
+    "summary": "Supreme Court: Seclink Dharavi Adani Tender Challenge Dismissed Wansom AI",
+    "topic": "Safety and transparency",
+    "city": "Not specified in sources",
+    "state": "India",
+    "status": "Spotted",
+    "whoPays": "Funder wanted",
+    "oneLineIdea": "Public data dashboard with plain charts and question log",
+    "brief": {
+      "fullPlan": "Build a small paid prototype first for: Public data dashboard with plain charts and question log. Grounded strictly in the cited public sources.",
+      "localNotes": "Target area: India, India. Verify details with a local checker before publishing."
+    },
+    "whatCountsAsFixed": [
+      "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+      "Public status or alerts update accurately with clear timestamps.",
+      "Runs reliably for 30 days with real local users and checker sign-off."
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "type": "tender",
+        "title": "Supreme Court: Seclink Dharavi Adani Tender Challenge Dismissed",
+        "outlet": "Wansom AI",
+        "publisher": "Wansom AI",
+        "date": "2026-12-04T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEMzVFFqSkJCMXZ4NUlhV3FPRkF6YVFrVlFiay14ajhqbThHZEpzMWo4blpLelUyR1RpS29KTElsem1seXdFMDBNY0FEcW5ZMlI1eDBRc1cxN0JKQjMzTEFXdnFDaUhLWTlCNms0c18yY0lqOElnSWhlSzNFbVk5bUZ5UEZPWXZhVkh1djhyVGN3MXB5MGNfZ1FTRUc1a2x5akxiTWh6VmJaZ2tMakZ2b0phd2d2WTJWQlB0VVNn?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEMzVFFqSkJCMXZ4NUlhV3FPRkF6YVFrVlFiay14ajhqbThHZEpzMWo4blpLelUyR1RpS29KTElsem1seXdFMDBNY0FEcW5ZMlI1eDBRc1cxN0JKQjMzTEFXdnFDaUhLWTlCNms0c18yY0lqOElnSWhlSzNFbVk5bUZ5UEZPWXZhVkh1djhyVGN3MXB5MGNfZ1FTRUc1a2x5akxiTWh6VmJaZ2tMakZ2b0phd2d2WTJWQlB0VVNn?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:03Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-live-bc2a24cd-1",
+        "status": "Spotted",
+        "date": "2026-12-17T12:24:39Z",
+        "note": "Spotted from verified public sources."
+      }
+    ],
+    "verified": true,
+    "sensitive": false,
+    "reviewStatus": "human_checked",
+    "publishedAt": "2026-12-18T17:07:58Z",
+    "pausedReason": null,
+    "approvedAt": "2026-12-18T06:17:58Z",
+    "checkedAt": "2026-12-18T17:07:58Z",
+    "watchState": "open",
+    "watchEvidence": [],
+    "createdAt": "2026-12-17T12:24:39Z",
+    "whatCouldBeBuilt": {
+      "solutionName": "Public data dashboard with plain charts and question log",
+      "whatItIs": [
+        {
+          "text": "Public sources report: Supreme Court: Seclink Dharavi Adani Tender Challenge Dismissed Wansom AI",
+          "basis": "from_sources"
+        },
+        {
+          "text": "A lightweight open-source public data dashboard with plain charts and question log designed for low-bandwidth Android phones and plain-language local use.",
+          "basis": "suggestion"
+        }
+      ],
+      "whoUsesIt": {
+        "affectedPeople": [
+          {
+            "text": "Residents, citizens, or local stakeholders directly affected by the issue reported in the cited sources.",
+            "basis": "from_sources"
+          }
+        ],
+        "operators": [
+          {
+            "text": "Public department staff, ward/district coordinators, or civic NGO operators who publish updates.",
+            "basis": "suggestion"
+          }
+        ]
+      },
+      "keyFeatures": [
+        {
+          "text": "Mobile-first status page showing current updates with clear IST timestamps.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Simple intake form or structured submission log with zero personal data published publicly.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Plain-language local interface (English plus local Indian language support).",
+          "basis": "suggestion"
+        },
+        {
+          "text": "CSV / JSON open export so public offices and local checkers can audit progress.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Source-linked public status history showing when each item was last checked.",
+          "basis": "suggestion"
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": 1,
+          "text": "Affected user opens the lightweight web link on their phone (no heavy app install required).",
+          "basis": "suggestion"
+        },
+        {
+          "step": 2,
+          "text": "User views the latest verified status or submits a structured update for their area.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 3,
+          "text": "Operator desk reviews incoming entries in a clean, calm queue.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 4,
+          "text": "Public status board updates automatically with a clear timestamp and source note.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 5,
+          "text": "Local checkers verify real-world accuracy over a 30-day trial period.",
+          "basis": "suggestion"
+        }
+      ],
+      "dataNeeded": [
+        {
+          "text": "unknown — no specific open dataset or public API is named in the cited sources",
+          "basis": "from_sources"
+        }
+      ],
+      "suggestedStack": [
+        {
+          "text": "Next.js + TypeScript + Tailwind CSS (free, open-source web frontend)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "SQLite or PostgreSQL (free, open-source database)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Python FastAPI or Next.js API routes (free, open-source backend)",
+          "basis": "suggestion"
+        }
+      ],
+      "firstVersionScope": {
+        "inV1": [
+          {
+            "text": "Core public lookup/status view and basic operator update form.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Mobile-friendly layout and plain-language labels.",
+            "basis": "suggestion"
+          }
+        ],
+        "outOfV1": [
+          {
+            "text": "Native iOS/Android app store builds.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Complex third-party ERP integrations not confirmed in the sources.",
+            "basis": "suggestion"
+          }
+        ],
+        "targetWeeks": "4-6 weeks (estimate)"
+      },
+      "risksAndLimits": {
+        "privacy": {
+          "text": "Must never publish personal names, phone numbers, or private addresses collected in reports.",
+          "basis": "suggestion"
+        },
+        "adoption": {
+          "text": "Will stall if the responsible local office does not update statuses regularly.",
+          "basis": "suggestion"
+        },
+        "accuracy": {
+          "text": "Requires periodic human checks against official notices so stale data is not mistaken for live truth.",
+          "basis": "suggestion"
+        }
+      },
+      "existingTools": [
+        {
+          "text": "None confirmed live in the already-fixed watcher check (gap: no verified public tool found for this specific workflow yet).",
+          "basis": "from_sources"
+        }
+      ],
+      "successMeasures": [
+        {
+          "text": "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Public status or alerts update accurately with clear timestamps.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Runs reliably for 30 days with real local users and checker sign-off.",
+          "basis": "from_sources"
+        }
+      ],
+      "effortWeeks": "4-6 weeks (estimate)",
+      "assumptions": [
+        {
+          "text": "Assumes an institutional partner or civic group is willing to keep status data updated after launch.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Assumes most end users access the tool on everyday Android smartphones over mobile data.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Full article text could not be read directly (aggregator redirect, paywall, or robots.txt); brief is grounded in headline/snippet only.",
+          "basis": "from_sources"
+        }
+      ],
+      "confidence": "low"
+    },
+    "location": {
+      "text": "Not specified in sources",
+      "level": null,
+      "sourceUrl": null
+    },
+    "officialContact": null
+  },
+  {
+    "id": "live-0d792ecc",
+    "slug": "oricon-enterprises-limited-proposes-rs-167-75-crore-tender-buyba",
+    "title": "Oricon Enterprises Limited proposes Rs 167.75 crore tender buyback",
+    "summary": "Oricon Enterprises Limited proposes Rs 167.75 crore tender buyback Multibagg AI",
+    "topic": "City services",
+    "city": "Not specified in sources",
+    "state": "India",
+    "status": "Spotted",
+    "whoPays": "Funder wanted",
+    "oneLineIdea": "Resident reporting web app with ward status board",
+    "brief": {
+      "fullPlan": "Build a small paid prototype first for: Resident reporting web app with ward status board. Grounded strictly in the cited public sources.",
+      "localNotes": "Target area: India, India. Verify details with a local checker before publishing."
+    },
+    "whatCountsAsFixed": [
+      "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+      "Public status or alerts update accurately with clear timestamps.",
+      "Runs reliably for 30 days with real local users and checker sign-off."
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "type": "tender",
+        "title": "Oricon Enterprises Limited proposes Rs 167.75 crore tender buyback",
+        "outlet": "Multibagg AI",
+        "publisher": "Multibagg AI",
+        "date": "2026-12-11T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMlFHLW5TajRnODg1T2FrY1VRT0J0cFhTU3ByLUpmZEcxbklVbzFzZTluMGpRUEFmV1FMWE5ObG5JRVlNVTA3ZGx3NFNZeXB3YUF4a3pEaDUwTEh6TGpJZ0pmb0FrdWhWTlY3NHhUbXk5MEdEazhfaHZVN0xldDVENEhybndMOVhDMzVOd2tFTkU1WVp3a24yekJjbGFVckJ3T0Zkbk4tNGN6OXNZczlvOE5PVHlHR05tVzNjNDlnOWxqeDZXaUE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMlFHLW5TajRnODg1T2FrY1VRT0J0cFhTU3ByLUpmZEcxbklVbzFzZTluMGpRUEFmV1FMWE5ObG5JRVlNVTA3ZGx3NFNZeXB3YUF4a3pEaDUwTEh6TGpJZ0pmb0FrdWhWTlY3NHhUbXk5MEdEazhfaHZVN0xldDVENEhybndMOVhDMzVOd2tFTkU1WVp3a24yekJjbGFVckJ3T0Zkbk4tNGN6OXNZczlvOE5PVHlHR05tVzNjNDlnOWxqeDZXaUE?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:03Z"
+      },
+      {
+        "id": "src-2",
+        "type": "tender",
+        "title": "Medi Assist sets Rs 49.27 crore tender buyback at Rs 425",
+        "outlet": "Multibagg AI",
+        "publisher": "Multibagg AI",
+        "date": "2026-11-23T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEtxTWJ2Z25QSGxjaGt5dEJuR2hSeFVUN19kS0U0WG9TNi10aHk0Nmx1dlltR3E2UG52UENtbldCejBSWUhjLTlId2ZPRFpIZldoY2JwVlZ1TTNsRlpjMGlNcVVGZFVvUVoxUmM4TklBZ2UzdmlfVWFjRlNJdUxWUWVDd3ZGNXNHV2k1b0xJNElhU1pUOWNoNGdhNU41bHczVThGa0FDVkljUFhETEY1Q2Rhb3FkWHM?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEtxTWJ2Z25QSGxjaGt5dEJuR2hSeFVUN19kS0U0WG9TNi10aHk0Nmx1dlltR3E2UG52UENtbldCejBSWUhjLTlId2ZPRFpIZldoY2JwVlZ1TTNsRlpjMGlNcVVGZFVvUVoxUmM4TklBZ2UzdmlfVWFjRlNJdUxWUWVDd3ZGNXNHV2k1b0xJNElhU1pUOWNoNGdhNU41bHczVThGa0FDVkljUFhETEY1Q2Rhb3FkWHM?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:03Z"
+      },
+      {
+        "id": "src-3",
+        "type": "tender",
+        "title": "KAMA Holdings proposes ₹350 crore buyback; promoters to tender",
+        "outlet": "Multibagg AI",
+        "publisher": "Multibagg AI",
+        "date": "2026-11-20T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3VqNlFHVlBfaVNkelAzcURMQThCVUhYbmx1QVZpcjJNOVZuMlBsSkYyZXk0WUcwZzBFN1dTVXJ4Mlg5OThwMUR0RWNRbm1DcElleEZqeko3SlFHbXRCaFFzYURkaDMySzg2RVdmN1lpN1lLeGozTXRGdXVSaXF0QmhtOF9MbjBjalV1X252Z2o5b0FpQlY0M2dHS1h0NzRuR2lRd3d4QVNZWmtEeXVSajRIZWttSDhh?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3VqNlFHVlBfaVNkelAzcURMQThCVUhYbmx1QVZpcjJNOVZuMlBsSkYyZXk0WUcwZzBFN1dTVXJ4Mlg5OThwMUR0RWNRbm1DcElleEZqeko3SlFHbXRCaFFzYURkaDMySzg2RVdmN1lpN1lLeGozTXRGdXVSaXF0QmhtOF9MbjBjalV1X252Z2o5b0FpQlY0M2dHS1h0NzRuR2lRd3d4QVNZWmtEeXVSajRIZWttSDhh?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:04Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-live-0d792ecc-1",
+        "status": "Spotted",
+        "date": "2026-12-17T12:24:39Z",
+        "note": "Spotted from verified public sources."
+      }
+    ],
+    "verified": true,
+    "sensitive": false,
+    "reviewStatus": "human_checked",
+    "publishedAt": "2026-12-18T17:07:58Z",
+    "pausedReason": null,
+    "approvedAt": "2026-12-18T06:17:56Z",
+    "checkedAt": "2026-12-18T17:07:58Z",
+    "watchState": "open",
+    "watchEvidence": [],
+    "createdAt": "2026-12-17T12:24:39Z",
+    "whatCouldBeBuilt": {
+      "solutionName": "Resident reporting web app with ward status board",
+      "whatItIs": [
+        {
+          "text": "Public sources report: Oricon Enterprises Limited proposes Rs 167.75 crore tender buyback Multibagg AI",
+          "basis": "from_sources"
+        },
+        {
+          "text": "A lightweight open-source resident reporting web app with ward status board designed for low-bandwidth Android phones and plain-language local use.",
+          "basis": "suggestion"
+        }
+      ],
+      "whoUsesIt": {
+        "affectedPeople": [
+          {
+            "text": "Residents, citizens, or local stakeholders directly affected by the issue reported in the cited sources.",
+            "basis": "from_sources"
+          }
+        ],
+        "operators": [
+          {
+            "text": "Public department staff, ward/district coordinators, or civic NGO operators who publish updates.",
+            "basis": "suggestion"
+          }
+        ]
+      },
+      "keyFeatures": [
+        {
+          "text": "Mobile-first status page showing current updates with clear IST timestamps.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Simple intake form or structured submission log with zero personal data published publicly.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Plain-language local interface (English plus local Indian language support).",
+          "basis": "suggestion"
+        },
+        {
+          "text": "CSV / JSON open export so public offices and local checkers can audit progress.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Source-linked public status history showing when each item was last checked.",
+          "basis": "suggestion"
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": 1,
+          "text": "Affected user opens the lightweight web link on their phone (no heavy app install required).",
+          "basis": "suggestion"
+        },
+        {
+          "step": 2,
+          "text": "User views the latest verified status or submits a structured update for their area.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 3,
+          "text": "Operator desk reviews incoming entries in a clean, calm queue.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 4,
+          "text": "Public status board updates automatically with a clear timestamp and source note.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 5,
+          "text": "Local checkers verify real-world accuracy over a 30-day trial period.",
+          "basis": "suggestion"
+        }
+      ],
+      "dataNeeded": [
+        {
+          "text": "unknown — no specific open dataset or public API is named in the cited sources",
+          "basis": "from_sources"
+        }
+      ],
+      "suggestedStack": [
+        {
+          "text": "Next.js + TypeScript + Tailwind CSS (free, open-source web frontend)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "SQLite or PostgreSQL (free, open-source database)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Python FastAPI or Next.js API routes (free, open-source backend)",
+          "basis": "suggestion"
+        }
+      ],
+      "firstVersionScope": {
+        "inV1": [
+          {
+            "text": "Core public lookup/status view and basic operator update form.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Mobile-friendly layout and plain-language labels.",
+            "basis": "suggestion"
+          }
+        ],
+        "outOfV1": [
+          {
+            "text": "Native iOS/Android app store builds.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Complex third-party ERP integrations not confirmed in the sources.",
+            "basis": "suggestion"
+          }
+        ],
+        "targetWeeks": "4-6 weeks (estimate)"
+      },
+      "risksAndLimits": {
+        "privacy": {
+          "text": "Must never publish personal names, phone numbers, or private addresses collected in reports.",
+          "basis": "suggestion"
+        },
+        "adoption": {
+          "text": "Will stall if the responsible local office does not update statuses regularly.",
+          "basis": "suggestion"
+        },
+        "accuracy": {
+          "text": "Requires periodic human checks against official notices so stale data is not mistaken for live truth.",
+          "basis": "suggestion"
+        }
+      },
+      "existingTools": [
+        {
+          "text": "None confirmed live in the already-fixed watcher check (gap: no verified public tool found for this specific workflow yet).",
+          "basis": "from_sources"
+        }
+      ],
+      "successMeasures": [
+        {
+          "text": "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Public status or alerts update accurately with clear timestamps.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Runs reliably for 30 days with real local users and checker sign-off.",
+          "basis": "from_sources"
+        }
+      ],
+      "effortWeeks": "4-6 weeks (estimate)",
+      "assumptions": [
+        {
+          "text": "Assumes an institutional partner or civic group is willing to keep status data updated after launch.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Assumes most end users access the tool on everyday Android smartphones over mobile data.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Full article text could not be read directly (aggregator redirect, paywall, or robots.txt); brief is grounded in headline/snippet only.",
+          "basis": "from_sources"
+        }
+      ],
+      "confidence": "low"
+    },
+    "location": {
+      "text": "Not specified in sources",
+      "level": null,
+      "sourceUrl": null
+    },
+    "officialContact": null
+  },
+  {
+    "id": "live-79e33b1a",
+    "slug": "up-s-ai-platform-tender-allows-private-ai-models-sets-rules-on-g",
+    "title": "UP’s AI platform tender allows private AI models, sets rules on government data use",
+    "summary": "UP’s AI platform tender allows private AI models, sets rules on government data use ThePrint",
+    "topic": "City services",
+    "city": "Not specified in sources",
+    "state": "India",
+    "status": "Spotted",
+    "whoPays": "Funder wanted",
+    "oneLineIdea": "Resident reporting web app with ward status board",
+    "brief": {
+      "fullPlan": "Build a small paid prototype first for: Resident reporting web app with ward status board. Grounded strictly in the cited public sources.",
+      "localNotes": "Target area: India, India. Verify details with a local checker before publishing."
+    },
+    "whatCountsAsFixed": [
+      "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+      "Public status or alerts update accurately with clear timestamps.",
+      "Runs reliably for 30 days with real local users and checker sign-off."
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "type": "tender",
+        "title": "UP’s AI platform tender allows private AI models, sets rules on government data use",
+        "outlet": "ThePrint",
+        "publisher": "ThePrint",
+        "date": "2026-11-18T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajEzTnhIV0tLN05FWGVaeEFuVnc5eGthQzdjVE52d2VEV3J4TmxEeDhxZVMwY1lLZlplUWZ4b3cwMzY0S2hid2lhcC1fWkRFdDl3QkRLbWxIYWJNRk5yeldVeGhydlZObEo5OXJOZmZXY2lXMEtuWHc2SXdmTk4yT1h2bWZXelZnUGJqU3loRFVXLXdOejc0ZThLU1VvS3p2T0RLVXlfNTZ3amEwYmJmMXRQNWhYU2ljVjcwV0poRk1Bd3I1LVHSAcsBQVVfeXFMTnJpMVBDSl92a1FWNEMtaGVHRG5RaGtWQlRHRGx2VWZKMFVYZjdkVkpxaGpwbW9RWmFvT2d1dl9rd2RDN0lSZkkwMmFwZ0RhYXlBLWRZRE50NklaUDFGNUZvYlpLLTJLcUhmbFRNX3JvTjV1Vkh6OVA0UGRRLTE2YldGY1F4cF91ektUWWdxMEFZRFFQTWk2RTBFWlAxX2ItRkdCa1dzdm1pY2h6T1JXSWh2NmZ2QUZ5dldKQlBNYXNZbDB0d1pvaER1M0E?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajEzTnhIV0tLN05FWGVaeEFuVnc5eGthQzdjVE52d2VEV3J4TmxEeDhxZVMwY1lLZlplUWZ4b3cwMzY0S2hid2lhcC1fWkRFdDl3QkRLbWxIYWJNRk5yeldVeGhydlZObEo5OXJOZmZXY2lXMEtuWHc2SXdmTk4yT1h2bWZXelZnUGJqU3loRFVXLXdOejc0ZThLU1VvS3p2T0RLVXlfNTZ3amEwYmJmMXRQNWhYU2ljVjcwV0poRk1Bd3I1LVHSAcsBQVVfeXFMTnJpMVBDSl92a1FWNEMtaGVHRG5RaGtWQlRHRGx2VWZKMFVYZjdkVkpxaGpwbW9RWmFvT2d1dl9rd2RDN0lSZkkwMmFwZ0RhYXlBLWRZRE50NklaUDFGNUZvYlpLLTJLcUhmbFRNX3JvTjV1Vkh6OVA0UGRRLTE2YldGY1F4cF91ektUWWdxMEFZRFFQTWk2RTBFWlAxX2ItRkdCa1dzdm1pY2h6T1JXSWh2NmZ2QUZ5dldKQlBNYXNZbDB0d1pvaER1M0E?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:05Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-live-79e33b1a-1",
+        "status": "Spotted",
+        "date": "2026-12-17T11:40:43Z",
+        "note": "Spotted from verified public sources."
+      }
+    ],
+    "verified": true,
+    "sensitive": false,
+    "reviewStatus": "human_checked",
+    "publishedAt": "2026-12-18T17:07:58Z",
+    "pausedReason": null,
+    "approvedAt": "2026-12-18T06:17:55Z",
+    "checkedAt": "2026-12-18T17:07:58Z",
+    "watchState": "open",
+    "watchEvidence": [],
+    "createdAt": "2026-12-17T11:40:43Z",
+    "whatCouldBeBuilt": {
+      "solutionName": "Resident reporting web app with ward status board",
+      "whatItIs": [
+        {
+          "text": "Public sources report: UP’s AI platform tender allows private AI models, sets rules on government data use ThePrint",
+          "basis": "from_sources"
+        },
+        {
+          "text": "A lightweight open-source resident reporting web app with ward status board designed for low-bandwidth Android phones and plain-language local use.",
+          "basis": "suggestion"
+        }
+      ],
+      "whoUsesIt": {
+        "affectedPeople": [
+          {
+            "text": "Residents, citizens, or local stakeholders directly affected by the issue reported in the cited sources.",
+            "basis": "from_sources"
+          }
+        ],
+        "operators": [
+          {
+            "text": "Public department staff, ward/district coordinators, or civic NGO operators who publish updates.",
+            "basis": "suggestion"
+          }
+        ]
+      },
+      "keyFeatures": [
+        {
+          "text": "Mobile-first status page showing current updates with clear IST timestamps.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Simple intake form or structured submission log with zero personal data published publicly.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Plain-language local interface (English plus local Indian language support).",
+          "basis": "suggestion"
+        },
+        {
+          "text": "CSV / JSON open export so public offices and local checkers can audit progress.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Source-linked public status history showing when each item was last checked.",
+          "basis": "suggestion"
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": 1,
+          "text": "Affected user opens the lightweight web link on their phone (no heavy app install required).",
+          "basis": "suggestion"
+        },
+        {
+          "step": 2,
+          "text": "User views the latest verified status or submits a structured update for their area.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 3,
+          "text": "Operator desk reviews incoming entries in a clean, calm queue.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 4,
+          "text": "Public status board updates automatically with a clear timestamp and source note.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 5,
+          "text": "Local checkers verify real-world accuracy over a 30-day trial period.",
+          "basis": "suggestion"
+        }
+      ],
+      "dataNeeded": [
+        {
+          "text": "unknown — no specific open dataset or public API is named in the cited sources",
+          "basis": "from_sources"
+        }
+      ],
+      "suggestedStack": [
+        {
+          "text": "Next.js + TypeScript + Tailwind CSS (free, open-source web frontend)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "SQLite or PostgreSQL (free, open-source database)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Python FastAPI or Next.js API routes (free, open-source backend)",
+          "basis": "suggestion"
+        }
+      ],
+      "firstVersionScope": {
+        "inV1": [
+          {
+            "text": "Core public lookup/status view and basic operator update form.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Mobile-friendly layout and plain-language labels.",
+            "basis": "suggestion"
+          }
+        ],
+        "outOfV1": [
+          {
+            "text": "Native iOS/Android app store builds.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Complex third-party ERP integrations not confirmed in the sources.",
+            "basis": "suggestion"
+          }
+        ],
+        "targetWeeks": "4-6 weeks (estimate)"
+      },
+      "risksAndLimits": {
+        "privacy": {
+          "text": "Must never publish personal names, phone numbers, or private addresses collected in reports.",
+          "basis": "suggestion"
+        },
+        "adoption": {
+          "text": "Will stall if the responsible local office does not update statuses regularly.",
+          "basis": "suggestion"
+        },
+        "accuracy": {
+          "text": "Requires periodic human checks against official notices so stale data is not mistaken for live truth.",
+          "basis": "suggestion"
+        }
+      },
+      "existingTools": [
+        {
+          "text": "None confirmed live in the already-fixed watcher check (gap: no verified public tool found for this specific workflow yet).",
+          "basis": "from_sources"
+        }
+      ],
+      "successMeasures": [
+        {
+          "text": "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Public status or alerts update accurately with clear timestamps.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Runs reliably for 30 days with real local users and checker sign-off.",
+          "basis": "from_sources"
+        }
+      ],
+      "effortWeeks": "4-6 weeks (estimate)",
+      "assumptions": [
+        {
+          "text": "Assumes an institutional partner or civic group is willing to keep status data updated after launch.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Assumes most end users access the tool on everyday Android smartphones over mobile data.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Full article text could not be read directly (aggregator redirect, paywall, or robots.txt); brief is grounded in headline/snippet only.",
+          "basis": "from_sources"
+        }
+      ],
+      "confidence": "low"
+    },
+    "location": {
+      "text": "Uttar Pradesh",
+      "level": "state",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajEzTnhIV0tLN05FWGVaeEFuVnc5eGthQzdjVE52d2VEV3J4TmxEeDhxZVMwY1lLZlplUWZ4b3cwMzY0S2hid2lhcC1fWkRFdDl3QkRLbWxIYWJNRk5yeldVeGhydlZObEo5OXJOZmZXY2lXMEtuWHc2SXdmTk4yT1h2bWZXelZnUGJqU3loRFVXLXdOejc0ZThLU1VvS3p2T0RLVXlfNTZ3amEwYmJmMXRQNWhYU2ljVjcwV0poRk1Bd3I1LVHSAcsBQVVfeXFMTnJpMVBDSl92a1FWNEMtaGVHRG5RaGtWQlRHRGx2VWZKMFVYZjdkVkpxaGpwbW9RWmFvT2d1dl9rd2RDN0lSZkkwMmFwZ0RhYXlBLWRZRE50NklaUDFGNUZvYlpLLTJLcUhmbFRNX3JvTjV1Vkh6OVA0UGRRLTE2YldGY1F4cF91ektUWWdxMEFZRFFQTWk2RTBFWlAxX2ItRkdCa1dzdm1pY2h6T1JXSWh2NmZ2QUZ5dldKQlBNYXNZbDB0d1pvaER1M0E?hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    "officialContact": null
+  },
+  {
+    "id": "live-6a119703",
+    "slug": "uttar-pradesh-is-buying-one-ai-platform-for-every-department-key",
+    "title": "Uttar Pradesh is buying one AI platform for every department, keyed to the Family ID.",
+    "summary": "Uttar Pradesh is buying one AI platform for every department, keyed to the Family ID. Internet Freedom Foundation (IFF)",
+    "topic": "City services",
+    "city": "Not specified in sources",
+    "state": "India",
+    "status": "Spotted",
+    "whoPays": "Funder wanted",
+    "oneLineIdea": "Resident reporting web app with ward status board",
+    "brief": {
+      "fullPlan": "Build a small paid prototype first for: Resident reporting web app with ward status board. Grounded strictly in the cited public sources.",
+      "localNotes": "Target area: India, India. Verify details with a local checker before publishing."
+    },
+    "whatCountsAsFixed": [
+      "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+      "Public status or alerts update accurately with clear timestamps.",
+      "Runs reliably for 30 days with real local users and checker sign-off."
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "type": "tender",
+        "title": "Uttar Pradesh is buying one AI platform for every department, keyed to the Family ID.",
+        "outlet": "Internet Freedom Foundation (IFF)",
+        "publisher": "Internet Freedom Foundation (IFF)",
+        "date": "2026-11-18T00:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFdOZDFYblFkaXdON2pQRXNBeVRsNDlQZW9RT1hRMVZwT2lQRXo4eWFuV1RyS2lQT0c4RTJFU09wZ3ZVRnZMd2NTLVR0bzAwcVVLZlNOWEJfMmxCRHlEeWtuUnVlam0weTFjT3FOOTZ0dUwxd3lCZDVNWFJjYkJoMjQxbVl5a2p6QjhReUhwQjAwbzRkckwzZTZsZW9RN0hOSHZNem0wQ0R1bkpOOXQydg?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFdOZDFYblFkaXdON2pQRXNBeVRsNDlQZW9RT1hRMVZwT2lQRXo4eWFuV1RyS2lQT0c4RTJFU09wZ3ZVRnZMd2NTLVR0bzAwcVVLZlNOWEJfMmxCRHlEeWtuUnVlam0weTFjT3FOOTZ0dUwxd3lCZDVNWFJjYkJoMjQxbVl5a2p6QjhReUhwQjAwbzRkckwzZTZsZW9RN0hOSHZNem0wQ0R1bkpOOXQydg?hl=en-IN&gl=IN&ceid=IN%3Aen",
+        "linkOk": true,
+        "checkedAt": "2026-12-18T17:08:05Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "ev-live-6a119703-1",
+        "status": "Spotted",
+        "date": "2026-12-17T11:40:43Z",
+        "note": "Spotted from verified public sources."
+      }
+    ],
+    "verified": true,
+    "sensitive": false,
+    "reviewStatus": "human_checked",
+    "publishedAt": "2026-12-18T17:07:58Z",
+    "pausedReason": null,
+    "approvedAt": "2026-12-18T06:17:54Z",
+    "checkedAt": "2026-12-18T17:07:58Z",
+    "watchState": "open",
+    "watchEvidence": [],
+    "createdAt": "2026-12-17T11:40:43Z",
+    "whatCouldBeBuilt": {
+      "solutionName": "Resident reporting web app with ward status board",
+      "whatItIs": [
+        {
+          "text": "Public sources report: Uttar Pradesh is buying one AI platform for every department, keyed to the Family ID. Internet Freedom Foundation (IFF)",
+          "basis": "from_sources"
+        },
+        {
+          "text": "A lightweight open-source resident reporting web app with ward status board designed for low-bandwidth Android phones and plain-language local use.",
+          "basis": "suggestion"
+        }
+      ],
+      "whoUsesIt": {
+        "affectedPeople": [
+          {
+            "text": "Residents, citizens, or local stakeholders directly affected by the issue reported in the cited sources.",
+            "basis": "from_sources"
+          }
+        ],
+        "operators": [
+          {
+            "text": "Public department staff, ward/district coordinators, or civic NGO operators who publish updates.",
+            "basis": "suggestion"
+          }
+        ]
+      },
+      "keyFeatures": [
+        {
+          "text": "Mobile-first status page showing current updates with clear IST timestamps.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Simple intake form or structured submission log with zero personal data published publicly.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Plain-language local interface (English plus local Indian language support).",
+          "basis": "suggestion"
+        },
+        {
+          "text": "CSV / JSON open export so public offices and local checkers can audit progress.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Source-linked public status history showing when each item was last checked.",
+          "basis": "suggestion"
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": 1,
+          "text": "Affected user opens the lightweight web link on their phone (no heavy app install required).",
+          "basis": "suggestion"
+        },
+        {
+          "step": 2,
+          "text": "User views the latest verified status or submits a structured update for their area.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 3,
+          "text": "Operator desk reviews incoming entries in a clean, calm queue.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 4,
+          "text": "Public status board updates automatically with a clear timestamp and source note.",
+          "basis": "suggestion"
+        },
+        {
+          "step": 5,
+          "text": "Local checkers verify real-world accuracy over a 30-day trial period.",
+          "basis": "suggestion"
+        }
+      ],
+      "dataNeeded": [
+        {
+          "text": "unknown — no specific open dataset or public API is named in the cited sources",
+          "basis": "from_sources"
+        }
+      ],
+      "suggestedStack": [
+        {
+          "text": "Next.js + TypeScript + Tailwind CSS (free, open-source web frontend)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "SQLite or PostgreSQL (free, open-source database)",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Python FastAPI or Next.js API routes (free, open-source backend)",
+          "basis": "suggestion"
+        }
+      ],
+      "firstVersionScope": {
+        "inV1": [
+          {
+            "text": "Core public lookup/status view and basic operator update form.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Mobile-friendly layout and plain-language labels.",
+            "basis": "suggestion"
+          }
+        ],
+        "outOfV1": [
+          {
+            "text": "Native iOS/Android app store builds.",
+            "basis": "suggestion"
+          },
+          {
+            "text": "Complex third-party ERP integrations not confirmed in the sources.",
+            "basis": "suggestion"
+          }
+        ],
+        "targetWeeks": "4-6 weeks (estimate)"
+      },
+      "risksAndLimits": {
+        "privacy": {
+          "text": "Must never publish personal names, phone numbers, or private addresses collected in reports.",
+          "basis": "suggestion"
+        },
+        "adoption": {
+          "text": "Will stall if the responsible local office does not update statuses regularly.",
+          "basis": "suggestion"
+        },
+        "accuracy": {
+          "text": "Requires periodic human checks against official notices so stale data is not mistaken for live truth.",
+          "basis": "suggestion"
+        }
+      },
+      "existingTools": [
+        {
+          "text": "None confirmed live in the already-fixed watcher check (gap: no verified public tool found for this specific workflow yet).",
+          "basis": "from_sources"
+        }
+      ],
+      "successMeasures": [
+        {
+          "text": "Core workflow works smoothly on everyday Android phones in under 1 minute.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Public status or alerts update accurately with clear timestamps.",
+          "basis": "from_sources"
+        },
+        {
+          "text": "Runs reliably for 30 days with real local users and checker sign-off.",
+          "basis": "from_sources"
+        }
+      ],
+      "effortWeeks": "4-6 weeks (estimate)",
+      "assumptions": [
+        {
+          "text": "Assumes an institutional partner or civic group is willing to keep status data updated after launch.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Assumes most end users access the tool on everyday Android smartphones over mobile data.",
+          "basis": "suggestion"
+        },
+        {
+          "text": "Full article text could not be read directly (aggregator redirect, paywall, or robots.txt); brief is grounded in headline/snippet only.",
+          "basis": "from_sources"
+        }
+      ],
+      "confidence": "low"
+    },
+    "location": {
+      "text": "Uttar Pradesh",
+      "level": "state",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFdOZDFYblFkaXdON2pQRXNBeVRsNDlQZW9RT1hRMVZwT2lQRXo4eWFuV1RyS2lQT0c4RTJFU09wZ3ZVRnZMd2NTLVR0bzAwcVVLZlNOWEJfMmxCRHlEeWtuUnVlam0weTFjT3FOOTZ0dUwxd3lCZDVNWFJjYkJoMjQxbVl5a2p6QjhReUhwQjAwbzRkckwzZTZsZW9RN0hOSHZNem0wQ0R1bkpOOXQydg?hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    "officialContact": null
+  }
+]

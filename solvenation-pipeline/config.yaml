@@ -1,0 +1,143 @@
+# Solvenation Pipeline configuration
+# Major Tier 1 and Tier 2 cities across India.
+# Edit these anytime to add or remove cities.
+
+region:
+  country: "India"
+  country_code: "IN"
+  cities:
+    # Tier 1 cities
+    - { name: "Mumbai", state: "Maharashtra", tier: 1 }
+    - { name: "Delhi", state: "Delhi", tier: 1 }
+    - { name: "Bengaluru", state: "Karnataka", tier: 1 }
+    - { name: "Hyderabad", state: "Telangana", tier: 1 }
+    - { name: "Chennai", state: "Tamil Nadu", tier: 1 }
+    - { name: "Kolkata", state: "West Bengal", tier: 1 }
+    - { name: "Pune", state: "Maharashtra", tier: 1 }
+    - { name: "Ahmedabad", state: "Gujarat", tier: 1 }
+    # Major Tier 2 cities
+    - { name: "Jaipur", state: "Rajasthan", tier: 2 }
+    - { name: "Surat", state: "Gujarat", tier: 2 }
+    - { name: "Lucknow", state: "Uttar Pradesh", tier: 2 }
+    - { name: "Indore", state: "Madhya Pradesh", tier: 2 }
+    - { name: "Nagpur", state: "Maharashtra", tier: 2 }
+    - { name: "Nashik", state: "Maharashtra", tier: 2 }
+    - { name: "Thane", state: "Maharashtra", tier: 2 }
+    - { name: "Bhopal", state: "Madhya Pradesh", tier: 2 }
+    - { name: "Patna", state: "Bihar", tier: 2 }
+    - { name: "Vadodara", state: "Gujarat", tier: 2 }
+    - { name: "Coimbatore", state: "Tamil Nadu", tier: 2 }
+    - { name: "Kochi", state: "Kerala", tier: 2 }
+    - { name: "Visakhapatnam", state: "Andhra Pradesh", tier: 2 }
+    - { name: "Bhubaneswar", state: "Odisha", tier: 2 }
+    - { name: "Chandigarh", state: "Chandigarh", tier: 2 }
+    - { name: "Guwahati", state: "Assam", tier: 2 }
+    - { name: "Thiruvananthapuram", state: "Kerala", tier: 2 }
+    - { name: "Mysuru", state: "Karnataka", tier: 2 }
+    - { name: "Kolhapur", state: "Maharashtra", tier: 2 }
+    - { name: "Balasore", state: "Odisha", tier: 2 }
+
+ai:
+  # Provider abstraction config — swap any model without code changes
+  writer_provider: "gemini"
+  verifier_provider: "openrouter"
+  gemini_main_model: "gemini-3.8-flash"
+  gemini_fast_model: "gemini-3.5-flash-lite"
+  openrouter_verify_model: "openrouter/free"
+  ollama_base_url: "http://localhost:11434"
+  ollama_model: "llama3.1:8b"
+  timeout_seconds: 30
+  max_retries: 2
+  retry_backoff_base_seconds: 2.0
+  fallbacks:
+    gemini_main:
+      - "gemini-2.5-flash"
+      - "gemini-2.0-flash"
+    gemini_fast:
+      - "gemini-2.5-flash-lite"
+      - "gemini-2.0-flash-lite"
+      - "gemini-2.5-flash"
+    openrouter_verify:
+      - "meta-llama/llama-3.3-70b-instruct:free"
+      - "qwen/qwen3-32b:free"
+      - "openrouter/free"
+  daily_quotas:
+    gemini-3.8-flash: 250
+    gemini-3.5-flash-lite: 1000
+    gemini-2.5-flash: 250
+    gemini-2.5-flash-lite: 1000
+    openrouter/free: 200
+    default: 200
+
+paths:
+  database: "pipeline.db"
+  live_export: "../data/live/problems.json"
+  held_export: "../data/live/held.json"
+
+publish_mode: "review"   # "review" | "auto" — locked to "review" until Phase 7 evaluation passes
+auto_publish: false
+auto_publish_daily_cap: 15
+auto_publish_min_score: 7
+
+fetcher:
+  user_agent: "SolvenationPipeline/0.1 (Civic public-data aggregator; polite robots.txt-compliant)"
+  timeout_seconds: 15
+  default_delay_seconds: 1.5
+  jitter_max_seconds: 0.6
+  max_items_per_source: 60
+
+# Editable IST schedule (all times in Asia/Kolkata; polite delays + jitter; one request at a time per source)
+schedule:
+  timezone: "Asia/Kolkata"
+  catchup_window_hours: 24
+  backoff_base_seconds: 300
+  backoff_max_seconds: 21600
+  news_rss:
+    interval_minutes: 60
+    start_hour_ist: 6
+    end_hour_ist: 23
+    use_etag_if_modified_since: true
+  gdelt:
+    interval_minutes: 60
+    slices_per_sweep: 3   # 1 rotating slice/hour -> full sweep every 3 hours
+    min_delay_seconds: 5.5
+  ai_drafting:
+    batch_hours_ist: [9, 14, 20]
+    max_clusters_per_batch: 15
+    daily_free_quota_cap: 45
+  tenders_open:
+    interval_hours: 2
+  tenders_awards:
+    interval_hours: 24
+  complaints:
+    interval_hours: 24
+  challenges:
+    interval_hours: 12
+  records:
+    interval_days: 7
+  already_fixed_watcher:
+    interval_days: 7
+
+# Editable freshness windows (used across fetching, filtering, and /solvenation-admin)
+freshness:
+  news:
+    daily_pull_days: 7
+    backfill_days: 60
+    card_newest_source_max_days: 30
+    card_oldest_displayed_source_max_days: 180
+    never_show_source_over_days: 365
+    stale_after_days: 60
+  tenders:
+    open_only: true
+    awards_max_days: 90
+  complaints:
+    theme_window_days: 90
+    active_within_days: 30
+  records:
+    latest_editions: 1
+    backfill_editions: 2
+    flag_over_months: 24
+  parliament:
+    max_months: 12
+  challenges:
+    open_only: true
