@@ -1,0 +1,42 @@
+# Gets new jobs every 12 hours and saves the list in the branch "jobs-data". The website reads it from there.
+# Uses only free public company feeds (jobs-module/companies.json): no API key.
+name: Update jobs
+
+on:
+  schedule:
+    - cron: "17 1,13 * * *"   # 06:47 and 18:47 in India
+  workflow_dispatch:            # the "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency: update-jobs
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Get the jobs
+        working-directory: jobs-module
+        env:
+          SOURCES: greenhouse,lever,smartrecruiters
+          SITE_DATA_DIR: ${{ runner.temp }}/out
+          DATABASE_URL: sqlite:///${{ runner.temp }}/jobs.db
+        run: |
+          mkdir -p "$SITE_DATA_DIR"
+          pip install -q -r requirements.txt
+          python -m jobs fetch
+          python -c "import json,os; n=json.load(open(os.environ['SITE_DATA_DIR']+'/jobs.json'))['total']; print(n,'jobs'); raise SystemExit(0 if n else 'No jobs found: the old list stays online')"
+      - name: Save the list in the branch jobs-data
+        run: |
+          mkdir "$RUNNER_TEMP/data" && cd "$RUNNER_TEMP/data"
+          cp "$RUNNER_TEMP/out/jobs.json" "$GITHUB_WORKSPACE/vercel.json" .
+          git init -q -b jobs-data
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update jobs"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" jobs-data
