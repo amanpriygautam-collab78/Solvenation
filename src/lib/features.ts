@@ -9,6 +9,8 @@ export const FEATURES = {
   builderPageInNav: false,
   funderPageInNav: false,
   checkerPageInNav: false,
+  /** Local jobs page (data from the jobs module: data/live/jobs.json) */
+  jobsPageInNav: true,
 
   /** Interactive flows that are not live yet */
   fundingLive: false,

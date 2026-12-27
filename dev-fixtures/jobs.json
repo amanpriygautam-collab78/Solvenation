@@ -1,0 +1,1483 @@
+{
+ "note": "Placeholder sample data for local development (?demo=1). All companies are fictional and links go to example.com.",
+ "generatedAt": "2026-12-24T19:16:20.111659Z",
+ "isSample": true,
+ "total": 34,
+ "tasks": [
+  {
+   "key": "data_entry",
+   "label": "Data entry and typing",
+   "idea": "A form, scanner or voice typing app that fills in the records, so a person only checks them."
+  },
+  {
+   "key": "office_paperwork",
+   "label": "Back office paperwork",
+   "idea": "Online forms with automatic filing, so papers are not typed and sorted by hand."
+  },
+  {
+   "key": "document_check",
+   "label": "Checking documents",
+   "idea": "An app that reads each document and points out what is missing or wrong."
+  },
+  {
+   "key": "bills_accounts",
+   "label": "Bills and account entries",
+   "idea": "A tool that reads bills, makes the entries and matches them with payments."
+  },
+  {
+   "key": "reports",
+   "label": "Routine reports",
+   "idea": "A dashboard that collects the numbers and sends the daily report on its own."
+  },
+  {
+   "key": "calls",
+   "label": "Routine calls and reminders",
+   "idea": "WhatsApp or SMS reminders with a call list, so people only make the calls that need a person."
+  },
+  {
+   "key": "questions",
+   "label": "Answering the same questions",
+   "idea": "A chat helper on WhatsApp or the website that answers the common questions."
+  },
+  {
+   "key": "bookings",
+   "label": "Bookings and front desk",
+   "idea": "An online booking page with automatic reminders and a visitor list."
+  },
+  {
+   "key": "orders_stock",
+   "label": "Orders and stock records",
+   "idea": "A stock app with barcode scanning that updates orders and stock together."
+  },
+  {
+   "key": "listings",
+   "label": "Product listings",
+   "idea": "A tool that fills every shopping site from one product sheet."
+  },
+  {
+   "key": "lists",
+   "label": "Collecting lists and leads",
+   "idea": "A tool that gathers the list from sources that allow it and removes repeats."
+  }
+ ],
+ "areas": [
+  {
+   "city": "Mumbai",
+   "totalJobs": 14,
+   "cityWideJobs": 3,
+   "localities": [
+    {
+     "name": "Andheri",
+     "jobs": 1
+    },
+    {
+     "name": "Bandra",
+     "jobs": 0
+    },
+    {
+     "name": "Bandra Kurla Complex",
+     "jobs": 0
+    },
+    {
+     "name": "Bhandup",
+     "jobs": 2
+    },
+    {
+     "name": "Borivali",
+     "jobs": 1
+    },
+    {
+     "name": "Chandivali",
+     "jobs": 0
+    },
+    {
+     "name": "Chembur",
+     "jobs": 0
+    },
+    {
+     "name": "Colaba",
+     "jobs": 0
+    },
+    {
+     "name": "Dadar",
+     "jobs": 0
+    },
+    {
+     "name": "Dahisar",
+     "jobs": 0
+    },
+    {
+     "name": "Fort",
+     "jobs": 0
+    },
+    {
+     "name": "Ghatkopar",
+     "jobs": 1
+    },
+    {
+     "name": "Goregaon",
+     "jobs": 0
+    },
+    {
+     "name": "Jogeshwari",
+     "jobs": 0
+    },
+    {
+     "name": "Kandivali",
+     "jobs": 0
+    },
+    {
+     "name": "Kurla",
+     "jobs": 0
+    },
+    {
+     "name": "Lower Parel",
+     "jobs": 1
+    },
+    {
+     "name": "Mahim",
+     "jobs": 0
+    },
+    {
+     "name": "Malad",
+     "jobs": 1
+    },
+    {
+     "name": "Matunga",
+     "jobs": 0
+    },
+    {
+     "name": "Mulund",
+     "jobs": 3
+    },
+    {
+     "name": "Nariman Point",
+     "jobs": 0
+    },
+    {
+     "name": "Powai",
+     "jobs": 0
+    },
+    {
+     "name": "Santacruz",
+     "jobs": 0
+    },
+    {
+     "name": "Sion",
+     "jobs": 0
+    },
+    {
+     "name": "Vikhroli",
+     "jobs": 1
+    },
+    {
+     "name": "Vile Parle",
+     "jobs": 0
+    },
+    {
+     "name": "Wadala",
+     "jobs": 0
+    },
+    {
+     "name": "Worli",
+     "jobs": 0
+    }
+   ]
+  },
+  {
+   "city": "Thane",
+   "totalJobs": 7,
+   "cityWideJobs": 1,
+   "localities": [
+    {
+     "name": "Balkum",
+     "jobs": 0
+    },
+    {
+     "name": "Ghodbunder Road",
+     "jobs": 2
+    },
+    {
+     "name": "Kalwa",
+     "jobs": 2
+    },
+    {
+     "name": "Mumbra",
+     "jobs": 0
+    },
+    {
+     "name": "Thane",
+     "jobs": 1
+    },
+    {
+     "name": "Wagle Estate",
+     "jobs": 1
+    }
+   ]
+  },
+  {
+   "city": "Navi Mumbai",
+   "totalJobs": 13,
+   "cityWideJobs": 1,
+   "localities": [
+    {
+     "name": "Airoli",
+     "jobs": 3
+    },
+    {
+     "name": "Belapur",
+     "jobs": 1
+    },
+    {
+     "name": "Ghansoli",
+     "jobs": 3
+    },
+    {
+     "name": "Kamothe",
+     "jobs": 0
+    },
+    {
+     "name": "Kharghar",
+     "jobs": 1
+    },
+    {
+     "name": "Kopar Khairane",
+     "jobs": 0
+    },
+    {
+     "name": "Mahape",
+     "jobs": 0
+    },
+    {
+     "name": "Nerul",
+     "jobs": 0
+    },
+    {
+     "name": "Panvel",
+     "jobs": 0
+    },
+    {
+     "name": "Turbhe",
+     "jobs": 2
+    },
+    {
+     "name": "Vashi",
+     "jobs": 2
+    }
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "id": "jsearch:js-2102",
+   "title": "Customer Support Executive (Chat Process)",
+   "company": "Arcwave Technologies",
+   "city": "Mumbai",
+   "locality": "Malad",
+   "area": "Malad West",
+   "isCityWide": false,
+   "locationText": "Malad West, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 216000.0,
+   "salaryMax": 288000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-24T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2102",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "customer support executive|arcwave technologies",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "questions"
+    ],
+    "evidence": [
+     "chat process",
+     "answer customer queries",
+     "chat support"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2106",
+   "title": "Document Processing Associate",
+   "company": "Lotus Care BPO",
+   "city": "Navi Mumbai",
+   "locality": "Ghansoli",
+   "area": "Ghansoli",
+   "isCityWide": false,
+   "locationText": "Ghansoli, Navi Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 204000.0,
+   "salaryMax": 252000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-24T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2106",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "document processing associate|lotus care bpo",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "document_check"
+    ],
+    "evidence": [
+     "document processing",
+     "check documents",
+     "process insurance claims",
+     "enter details"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600045513",
+   "title": "Back Office Executive",
+   "company": "Metro Ledger Accountants",
+   "city": "Mumbai",
+   "locality": "Mulund",
+   "area": "Mulund East",
+   "isCityWide": false,
+   "locationText": "Mulund (E), Mumbai",
+   "categoryLabel": "Admin",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-24T13:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600045513",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "back office executive|metro ledger accountants",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "office_paperwork"
+    ],
+    "evidence": [
+     "back office"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600034835",
+   "title": "Accounts Executive",
+   "company": "Lotus Care BPO",
+   "city": "Mumbai",
+   "locality": null,
+   "area": null,
+   "isCityWide": true,
+   "locationText": "Mumbai, Maharashtra",
+   "categoryLabel": "Accounting & Finance",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-24T05:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600034835",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "accounts executive|lotus care bpo",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "bills_accounts"
+    ],
+    "evidence": [
+     "accounts executive"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600108116",
+   "title": "Data Entry Operator",
+   "company": "Tejas Infra Projects",
+   "city": "Thane",
+   "locality": "Ghodbunder Road",
+   "area": "Ghodbunder Road",
+   "isCityWide": false,
+   "locationText": "Ghodbunder Road, Thane",
+   "categoryLabel": "Admin",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-24T05:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600108116",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "data entry operator|tejas infra projects",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "data_entry"
+    ],
+    "evidence": [
+     "data entry"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600080532",
+   "title": "Back Office Executive",
+   "company": "Lotus Care BPO",
+   "city": "Mumbai",
+   "locality": null,
+   "area": null,
+   "isCityWide": true,
+   "locationText": "Mumbai",
+   "categoryLabel": "Admin",
+   "jobType": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-24T04:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600080532",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "back office executive|lotus care bpo",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "office_paperwork"
+    ],
+    "evidence": [
+     "back office"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1101",
+   "title": "Data Entry Operator",
+   "company": "Kokan Fresh Exports",
+   "city": "Mumbai",
+   "locality": "Bhandup",
+   "area": "Bhandup West",
+   "isCityWide": false,
+   "locationText": "Bhandup West, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 168000.0,
+   "salaryMax": 216000.0,
+   "salaryText": "₹14,000 - ₹18,000 per month",
+   "postedAt": "2026-12-23T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1101",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "data entry operator|kokan fresh exports",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "data_entry"
+    ],
+    "evidence": [
+     "data entry",
+     "typing speed",
+     "maintain daily records"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1103",
+   "title": "KYC Document Verification Executive",
+   "company": "Trivani Housing Finance",
+   "city": "Navi Mumbai",
+   "locality": "Vashi",
+   "area": "Vashi",
+   "isCityWide": false,
+   "locationText": "Vashi, Navi Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 216000.0,
+   "salaryMax": 264000.0,
+   "salaryText": "₹18,000 - ₹22,000 per month",
+   "postedAt": "2026-12-23T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1103",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "kyc document verification executive|trivani housing finance",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "document_check"
+    ],
+    "evidence": [
+     "KYC",
+     "verify customer details"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1105",
+   "title": "Telecaller",
+   "company": "Vidyarthi Coaching Classes",
+   "city": "Thane",
+   "locality": "Wagle Estate",
+   "area": "Wagle Estate",
+   "isCityWide": false,
+   "locationText": "Wagle Estate, Thane, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Part-time",
+   "salaryMin": 120000.0,
+   "salaryMax": 168000.0,
+   "salaryText": "₹10,000 - ₹14,000 per month",
+   "postedAt": "2026-12-23T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1105",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "telecaller|vidyarthi coaching classes",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "calls"
+    ],
+    "evidence": [
+     "telecaller",
+     "fee reminders",
+     "fix appointments"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2101",
+   "title": "MIS Executive",
+   "company": "BlueHarbor Logistics",
+   "city": "Navi Mumbai",
+   "locality": "Airoli",
+   "area": "Airoli",
+   "isCityWide": false,
+   "locationText": "Airoli, Navi Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 240000.0,
+   "salaryMax": 312000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-23T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2101",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "mis executive|blueharbor logistics",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "reports"
+    ],
+    "evidence": [
+     "MIS executive",
+     "MIS reports",
+     "vlookup"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2105",
+   "title": "Front Office Executive",
+   "company": "Sahyadri Finserv",
+   "city": "Navi Mumbai",
+   "locality": "Belapur",
+   "area": "Belapur",
+   "isCityWide": false,
+   "locationText": "Belapur, Navi Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 192000.0,
+   "salaryMax": 240000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-23T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2105",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "front office executive|sahyadri finserv",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "bookings"
+    ],
+    "evidence": [
+     "front office executive",
+     "schedule meetings",
+     "visitor log",
+     "reception",
+     "courier"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2107",
+   "title": "Telecalling Executive",
+   "company": "Trivani Housing Finance",
+   "city": "Mumbai",
+   "locality": "Borivali",
+   "area": "Borivali West",
+   "isCityWide": false,
+   "locationText": "Borivali West, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 168000.0,
+   "salaryMax": 216000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-23T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2107",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "telecalling executive|trivani housing finance",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "calls"
+    ],
+    "evidence": [
+     "telecalling",
+     "outbound calls",
+     "payment reminders"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600167692",
+   "title": "Back Office Executive",
+   "company": "Metro Ledger Accountants",
+   "city": "Navi Mumbai",
+   "locality": "Vashi",
+   "area": "Vashi",
+   "isCityWide": false,
+   "locationText": "Vashi, Navi Mumbai",
+   "categoryLabel": "Admin",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-23T17:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600167692",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "back office executive|metro ledger accountants",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "office_paperwork"
+    ],
+    "evidence": [
+     "back office"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600090267",
+   "title": "Back Office Executive",
+   "company": "Udaan Staffing Solutions",
+   "city": "Thane",
+   "locality": null,
+   "area": null,
+   "isCityWide": true,
+   "locationText": "Thane, Maharashtra",
+   "categoryLabel": "Admin",
+   "jobType": "Part-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-23T10:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600090267",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "back office executive|udaan staffing solutions",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "office_paperwork"
+    ],
+    "evidence": [
+     "back office"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600160232",
+   "title": "Customer Support Executive",
+   "company": "Arcwave Technologies",
+   "city": "Navi Mumbai",
+   "locality": "Kharghar",
+   "area": "Kharghar",
+   "isCityWide": false,
+   "locationText": "Kharghar, Navi Mumbai",
+   "categoryLabel": "Customer Services",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-22T21:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600160232",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "customer support executive|arcwave technologies",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "questions"
+    ],
+    "evidence": [
+     "customer support executive"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1002",
+   "title": "Telecaller (Hindi/Marathi)",
+   "company": "Sahyadri Finserv",
+   "city": "Mumbai",
+   "locality": "Bhandup",
+   "area": "Bhandup East",
+   "isCityWide": false,
+   "locationText": "Bhandup East, Mumbai",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 180000.0,
+   "salaryMax": 264000.0,
+   "salaryText": "₹15,000 - ₹22,000 per month",
+   "postedAt": "2026-12-22T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1002",
+   "source": "jooble",
+   "publisher": "workindia.in",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "telecaller|sahyadri finserv",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "calls"
+    ],
+    "evidence": [
+     "telecaller",
+     "outbound calls"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1102",
+   "title": "Computer Operator",
+   "company": "Shree Samarth Diagnostics",
+   "city": "Thane",
+   "locality": "Kalwa",
+   "area": "Kalwa",
+   "isCityWide": false,
+   "locationText": "Kalwa, Thane, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 144000.0,
+   "salaryMax": 180000.0,
+   "salaryText": "₹12,000 - ₹15,000 per month",
+   "postedAt": "2026-12-22T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1102",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "computer operator|shree samarth diagnostics",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "data_entry"
+    ],
+    "evidence": [
+     "computer operator",
+     "updating records",
+     "scanning documents"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1106",
+   "title": "Receptionist",
+   "company": "Dantveda Dental Clinic",
+   "city": "Mumbai",
+   "locality": "Ghatkopar",
+   "area": "Ghatkopar East",
+   "isCityWide": false,
+   "locationText": "Ghatkopar East, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 156000.0,
+   "salaryMax": 204000.0,
+   "salaryText": "₹13,000 - ₹17,000 per month",
+   "postedAt": "2026-12-22T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1106",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "receptionist|dantveda dental clinic",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "bookings"
+    ],
+    "evidence": [
+     "receptionist",
+     "book appointments",
+     "visitor register",
+     "answer phone calls"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1109",
+   "title": "Data Entry Clerk",
+   "company": "Aarogya Point Hospital",
+   "city": "Mumbai",
+   "locality": "Mulund",
+   "area": "Mulund West",
+   "isCityWide": false,
+   "locationText": "Mulund West, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 156000.0,
+   "salaryMax": 192000.0,
+   "salaryText": "₹13,000 - ₹16,000 per month",
+   "postedAt": "2026-12-22T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1109",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "data entry clerk|aarogya point hospital",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "data_entry",
+     "office_paperwork"
+    ],
+    "evidence": [
+     "data entry",
+     "clerk",
+     "form filling"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2103",
+   "title": "Catalogue Executive",
+   "company": "Rangoli Kurtis Online",
+   "city": "Thane",
+   "locality": "Ghodbunder Road",
+   "area": "Ghodbunder Road",
+   "isCityWide": false,
+   "locationText": "Ghodbunder Road, Thane, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 180000.0,
+   "salaryMax": 240000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-22T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2103",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "catalogue executive|rangoli kurtis online",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "listings"
+    ],
+    "evidence": [
+     "catalogue executive",
+     "product listing",
+     "upload images",
+     "skus",
+     "online marketplaces"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2109",
+   "title": "Accounts Executive",
+   "company": "Navneel Auto Spares",
+   "city": "Navi Mumbai",
+   "locality": "Turbhe",
+   "area": "Turbhe",
+   "isCityWide": false,
+   "locationText": "Turbhe, Navi Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 240000.0,
+   "salaryMax": 324000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-22T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2109",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "accounts executive|navneel auto spares",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "bills_accounts"
+    ],
+    "evidence": [
+     "accounts executive",
+     "invoice entry",
+     "reconciliation",
+     "Tally",
+     "GST filing"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1104",
+   "title": "Billing Executive",
+   "company": "Aarogya Point Hospital",
+   "city": "Mumbai",
+   "locality": "Mulund",
+   "area": "Mulund West",
+   "isCityWide": false,
+   "locationText": "Mulund West, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 192000.0,
+   "salaryMax": 240000.0,
+   "salaryText": "₹16,000 - ₹20,000 per month",
+   "postedAt": "2026-12-21T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1104",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "billing executive|aarogya point hospital",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "bills_accounts"
+    ],
+    "evidence": [
+     "billing executive",
+     "prepare invoices",
+     "Tally"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1110",
+   "title": "Back Office Executive",
+   "company": "Kokan Fresh Exports",
+   "city": "Mumbai",
+   "locality": "Vikhroli",
+   "area": "Vikhroli",
+   "isCityWide": false,
+   "locationText": "Vikhroli, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 204000.0,
+   "salaryMax": 252000.0,
+   "salaryText": "₹17,000 - ₹21,000 per month",
+   "postedAt": "2026-12-21T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1110",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "back office executive|kokan fresh exports",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "office_paperwork"
+    ],
+    "evidence": [
+     "back office",
+     "filing",
+     "MIS reports"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2104",
+   "title": "Order Processing Executive",
+   "company": "Pinecrest Media",
+   "city": "Mumbai",
+   "locality": "Lower Parel",
+   "area": "Lower Parel",
+   "isCityWide": false,
+   "locationText": "Lower Parel, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 216000.0,
+   "salaryMax": 276000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-21T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2104",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "order processing executive|pinecrest media",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "orders_stock"
+    ],
+    "evidence": [
+     "order processing executive",
+     "order entry",
+     "purchase orders",
+     "dispatch schedule"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1004",
+   "title": "Accountant",
+   "company": "Metro Ledger Accountants",
+   "city": "Mumbai",
+   "locality": null,
+   "area": null,
+   "isCityWide": true,
+   "locationText": "Mumbai",
+   "categoryLabel": null,
+   "jobType": null,
+   "salaryMin": 350000.0,
+   "salaryMax": 350000.0,
+   "salaryText": "3.5 LPA",
+   "postedAt": "2026-12-20T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1004",
+   "source": "jooble",
+   "publisher": "shine.com",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "accountant|metro ledger accountants",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "bills_accounts"
+    ],
+    "evidence": [
+     "accountant",
+     "Tally",
+     "GST filing"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1107",
+   "title": "Store Keeper",
+   "company": "Navneel Auto Spares",
+   "city": "Navi Mumbai",
+   "locality": "Turbhe",
+   "area": "Turbhe",
+   "isCityWide": false,
+   "locationText": "Turbhe, Navi Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 180000.0,
+   "salaryMax": 228000.0,
+   "salaryText": "₹15,000 - ₹19,000 per month",
+   "postedAt": "2026-12-20T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1107",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "store keeper|navneel auto spares",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "orders_stock"
+    ],
+    "evidence": [
+     "store keeper",
+     "stock register",
+     "maintain stock",
+     "GRN",
+     "purchase orders"
+    ]
+   }
+  },
+  {
+   "id": "jsearch:js-2108",
+   "title": "Web Research Executive",
+   "company": "Udaan Staffing Solutions",
+   "city": "Mumbai",
+   "locality": "Andheri",
+   "area": "Andheri East",
+   "isCityWide": false,
+   "locationText": "Andheri East, Mumbai, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 192000.0,
+   "salaryMax": 240000.0,
+   "salaryText": null,
+   "postedAt": "2026-12-20T18:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jsearch-js-2108",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "attribution": "via Google for Jobs",
+   "attributionUrl": null,
+   "groupKey": "web research executive|udaan staffing solutions",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "lists"
+    ],
+    "evidence": [
+     "web research",
+     "data collection",
+     "internet research",
+     "building contact lists"
+    ]
+   }
+  },
+  {
+   "id": "jooble:1108",
+   "title": "Accounts Assistant",
+   "company": "Godavari Paper Mart",
+   "city": "Thane",
+   "locality": "Thane",
+   "area": "Thane West",
+   "isCityWide": false,
+   "locationText": "Thane West, Maharashtra",
+   "categoryLabel": null,
+   "jobType": "Full-time",
+   "salaryMin": 180000.0,
+   "salaryMax": 252000.0,
+   "salaryText": "₹15,000 - ₹21,000 per month",
+   "postedAt": "2026-12-19T19:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/jooble-1108",
+   "source": "jooble",
+   "publisher": "apna.co",
+   "attribution": "via Jooble",
+   "attributionUrl": "https://in.jooble.org",
+   "groupKey": "accounts assistant|godavari paper mart",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "bills_accounts"
+    ],
+    "evidence": [
+     "accounts assistant",
+     "reconciliation",
+     "Tally",
+     "voucher",
+     "GST return"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600190587",
+   "title": "Customer Support Executive",
+   "company": "BlueHarbor Logistics",
+   "city": "Navi Mumbai",
+   "locality": null,
+   "area": null,
+   "isCityWide": true,
+   "locationText": "Navi Mumbai, Maharashtra",
+   "categoryLabel": "Customer Services",
+   "jobType": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-19T13:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600190587",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "customer support executive|blueharbor logistics",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "questions"
+    ],
+    "evidence": [
+     "customer support executive"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600162380",
+   "title": "Accounts Executive",
+   "company": "Tejas Infra Projects",
+   "city": "Navi Mumbai",
+   "locality": "Ghansoli",
+   "area": "Ghansoli",
+   "isCityWide": false,
+   "locationText": "Ghansoli, Navi Mumbai",
+   "categoryLabel": "Accounting & Finance",
+   "jobType": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-16T20:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600162380",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "accounts executive|tejas infra projects",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "bills_accounts"
+    ],
+    "evidence": [
+     "accounts executive"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600156774",
+   "title": "Customer Support Executive",
+   "company": "Nimbus Softworks Pvt Ltd",
+   "city": "Navi Mumbai",
+   "locality": "Ghansoli",
+   "area": "Ghansoli",
+   "isCityWide": false,
+   "locationText": "Ghansoli, Navi Mumbai",
+   "categoryLabel": "Customer Services",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-04T21:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600156774",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "customer support executive|nimbus softworks",
+   "automation": {
+    "level": "part",
+    "tasks": [
+     "questions"
+    ],
+    "evidence": [
+     "customer support executive"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600164868",
+   "title": "Data Entry Operator",
+   "company": "Pinecrest Media",
+   "city": "Navi Mumbai",
+   "locality": "Airoli",
+   "area": "Airoli",
+   "isCityWide": false,
+   "locationText": "Airoli, Navi Mumbai",
+   "categoryLabel": "Admin",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-04T05:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600164868",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "data entry operator|pinecrest media",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "data_entry"
+    ],
+    "evidence": [
+     "data entry"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600184301",
+   "title": "Data Entry Operator",
+   "company": "Konkan Retail LLP",
+   "city": "Navi Mumbai",
+   "locality": "Airoli",
+   "area": "Airoli",
+   "isCityWide": false,
+   "locationText": "Airoli, Navi Mumbai",
+   "categoryLabel": "Admin",
+   "jobType": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-04T04:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600184301",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "data entry operator|konkan retail",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "data_entry"
+    ],
+    "evidence": [
+     "data entry"
+    ]
+   }
+  },
+  {
+   "id": "adzuna:4600113518",
+   "title": "Data Entry Operator",
+   "company": "Konkan Retail LLP",
+   "city": "Thane",
+   "locality": "Kalwa",
+   "area": "Kalwa",
+   "isCityWide": false,
+   "locationText": "Kalwa, Thane",
+   "categoryLabel": "Admin",
+   "jobType": "Full-time",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": null,
+   "postedAt": "2026-12-04T01:16:20Z",
+   "lastSeenAt": "2026-12-24T19:16:20.035593Z",
+   "status": "active",
+   "statusNote": null,
+   "applyUrl": "https://example.com/jobs/adzuna-4600113518",
+   "source": "adzuna",
+   "publisher": null,
+   "attribution": "Jobs by Adzuna",
+   "attributionUrl": "https://www.adzuna.in",
+   "groupKey": "data entry operator|konkan retail",
+   "automation": {
+    "level": "most",
+    "tasks": [
+     "data_entry"
+    ],
+    "evidence": [
+     "data entry"
+    ]
+   }
+  }
+ ]
+}

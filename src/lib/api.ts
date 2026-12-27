@@ -3,6 +3,7 @@
 // Never silently drops cards — tracks exact per-filter counts and dropped reasons.
 
 import { unstable_noStore as noStore } from "next/cache";
+import jobsSource from "../../jobs-source.json";
 import { FEATURES } from "@/lib/features";
 import { runBuddyScript } from "@/lib/buddyScript";
 import type {
@@ -13,6 +14,10 @@ import type {
   Builder,
   BuilderApplication,
   Checker,
+  Job,
+  JobAutomation,
+  JobsData,
+  JobTask,
   CityBoardEntry,
   Fixed,
   FixedByOthersRecord,
@@ -486,4 +491,124 @@ export async function getSiteStats(options?: {
     citiesCount: uniqueCities.size,
     lastUpdatedAt,
   };
+}
+
+
+// ---------------------------------------------------------------------------
+// Local jobs
+// Written by the jobs module (see JOBS_INTEGRATION.md) to data/live/jobs.json.
+// Read fresh on every request, like problems.json. Never throws: no file = no jobs.
+// ---------------------------------------------------------------------------
+
+/** Safety net: hide jobs older than this even if the file was not refreshed. */
+const JOB_MAX_AGE_DAYS = 30;
+const COMPANY_FEEDS = new Set(["greenhouse", "lever", "smartrecruiters"]);
+
+function isUsableJob(value: unknown): value is Job {
+  if (!value || typeof value !== "object") return false;
+  const j = value as Partial<Job>;
+  return (
+    typeof j.id === "string" &&
+    typeof j.title === "string" &&
+    j.title.trim() !== "" &&
+    typeof j.city === "string" &&
+    j.city.trim() !== "" &&
+    j.city.toLowerCase() !== "india" &&
+    typeof j.applyUrl === "string" &&
+    /^https?:\/\//.test(j.applyUrl) &&
+    typeof j.attribution === "string" &&
+    j.attribution.trim() !== ""
+  );
+}
+
+function isJobTask(value: unknown): value is JobTask {
+  const t = value as Partial<JobTask> | null;
+  return Boolean(t && typeof t.key === "string" && typeof t.label === "string" && typeof t.idea === "string");
+}
+
+/** Keep only task keys that exist in this file. No known task = no routine work. */
+function readAutomation(value: unknown, known: Set<string>): JobAutomation | null {
+  if (!value || typeof value !== "object") return null;
+  const a = value as Partial<JobAutomation>;
+  const tasks = Array.isArray(a.tasks) ? a.tasks.filter((k) => known.has(k)) : [];
+  if (tasks.length === 0) return null;
+  return {
+    level: a.level === "most" ? "most" : "part",
+    tasks,
+    evidence: Array.isArray(a.evidence) ? a.evidence.filter((e) => typeof e === "string") : [],
+  };
+}
+
+/** The job list from the web, kept for 15 minutes. null = not reachable, then the local file is used. */
+async function fetchJobsFile(url: string): Promise<string | null> {
+  try {
+    const res = await fetch(url, { next: { revalidate: 900 }, signal: AbortSignal.timeout(8000) });
+    return res.ok ? await res.text() : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function getJobs(options?: { demo?: boolean }): Promise<JobsData> {
+  noStore();
+  const empty: JobsData = { jobs: [], tasks: [], areas: [], generatedAt: null, canReport: true, isSample: false };
+  if (typeof window !== "undefined") return empty;
+
+  try {
+    const fs = await import(/* webpackIgnore: true */ "node:fs/promises");
+    const path = await import(/* webpackIgnore: true */ "node:path");
+    const useDevFixtures =
+      process.env.NODE_ENV !== "production" && Boolean(options?.demo);
+    const file = useDevFixtures
+      ? path.join(process.cwd(), "dev-fixtures", "jobs.json")
+      : path.join(process.cwd(), "data", "live", "jobs.json");
+
+    // On the public site the list comes from GitHub, where a timer updates it (.github/workflows/update-jobs.yml).
+    const url = process.env.JOBS_DATA_URL || (process.env.NODE_ENV === "production" ? jobsSource.url : "");
+    const online = useDevFixtures || !url ? null : await fetchJobsFile(url);
+    const parsed = JSON.parse(online ?? (await fs.readFile(file, "utf-8"))) as Partial<JobsData>;
+    // Made-up jobs are only for ?demo=1 in development. The normal page shows real jobs or nothing.
+    if (parsed.isSample === true && !useDevFixtures) return empty;
+    const tasks = Array.isArray(parsed.tasks) ? parsed.tasks.filter(isJobTask) : [];
+    const knownTasks = new Set(tasks.map((t) => t.key));
+    const generatedAt = typeof parsed.generatedAt === "string" ? parsed.generatedAt : null;
+
+    // The sample file never changes, so move its dates to today. Else it would be empty after 30 days.
+    const move = useDevFixtures && generatedAt ? Date.now() - new Date(generatedAt).getTime() : 0;
+    const moved = (iso: string | null) =>
+      iso && move ? new Date(new Date(iso).getTime() + move).toISOString() : iso;
+
+    const cutoff = Date.now() - JOB_MAX_AGE_DAYS * 24 * 60 * 60 * 1000;
+    const jobs = (Array.isArray(parsed.jobs) ? parsed.jobs : [])
+      .filter(isUsableJob)
+      .map((j): Job => {
+        // Files from the older jobs module can hold pay guessed by Adzuna. Never show a guess as a fact.
+        const guessed = (j as { salaryIsEstimate?: boolean }).salaryIsEstimate === true;
+        return {
+          ...j,
+          postedAt: moved(j.postedAt),
+          lastSeenAt: moved(j.lastSeenAt),
+          salaryMin: guessed ? null : j.salaryMin,
+          salaryMax: guessed ? null : j.salaryMax,
+          status: j.status === "possibly_closed" ? "possibly_closed" : "active",
+          automation: readAutomation(j.automation, knownTasks),
+        };
+      })
+      .filter((j) => {
+        // A company's own feed lists only open jobs, so there the day we last saw the job counts.
+        const date = COMPANY_FEEDS.has(j.source) ? j.lastSeenAt : j.postedAt;
+        return !date || new Date(date).getTime() >= cutoff;
+      });
+
+    return {
+      jobs,
+      tasks,
+      areas: Array.isArray(parsed.areas) ? parsed.areas : [],
+      generatedAt: moved(generatedAt),
+      canReport: online === null,
+      isSample: parsed.isSample === true,
+    };
+  } catch {
+    return empty;
+  }
 }

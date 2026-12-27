@@ -23,6 +23,7 @@ export function Header() {
 
   const navItems: { href: string; label: string }[] = [
     { href: "/problems", label: t("nav.problems") },
+    ...(FEATURES.jobsPageInNav ? [{ href: "/jobs", label: t("nav.jobs") }] : []),
     ...(FEATURES.fixedPageInNav
       ? [{ href: "/fixed", label: t("nav.fixed") }]
       : []),

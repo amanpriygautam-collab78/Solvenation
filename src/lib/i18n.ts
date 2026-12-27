@@ -8,6 +8,7 @@ export const LOCALES: { code: Locale; label: string; name: string }[] = [
 
 const EN = {
   "nav.problems": "Problems",
+  "nav.jobs": "Local jobs",
   "nav.fixed": "Fixed",
   "nav.community": "Community",
   "nav.howItWorks": "How it works",
@@ -42,6 +43,7 @@ export type TranslationKey = keyof typeof EN;
 
 const HI: Partial<Record<TranslationKey, string>> = {
   "nav.problems": "समस्याएँ",
+  "nav.jobs": "स्थानीय नौकरियाँ",
   "nav.fixed": "हल हो चुकी",
   "nav.community": "समुदाय",
   "nav.howItWorks": "कैसे काम करता है",
@@ -64,6 +66,7 @@ const HI: Partial<Record<TranslationKey, string>> = {
 
 const MR: Partial<Record<TranslationKey, string>> = {
   "nav.problems": "समस्या",
+  "nav.jobs": "स्थानिक नोकऱ्या",
   "nav.fixed": "सोडवलेल्या",
   "nav.community": "समुदाय",
   "nav.howItWorks": "हे कसे चालते",

@@ -35,4 +35,6 @@ solvenation-pipeline/logs/
 solvenation-pipeline/backups/
 data/live/held.json
 data/live/local_queues/
+# Jobs from Adzuna/Jooble/JSearch: written by the jobs module, not republished in this public repo
+data/live/jobs.json
 

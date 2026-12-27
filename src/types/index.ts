@@ -489,3 +489,88 @@ export interface BuddyReply {
   chips: string[];
   actions?: BuddyAction[];
 }
+
+// ---------------------------------------------------------------------------
+// Local jobs (written to data/live/jobs.json by the jobs module)
+// ---------------------------------------------------------------------------
+
+/** "active" = seen in the latest refresh; "possibly_closed" = missing once or reported by a user. */
+export type JobStatus = "active" | "possibly_closed";
+
+/** A kind of routine work that software could do, e.g. "Data entry and typing". */
+export interface JobTask {
+  key: string;
+  label: string;
+  /** "What could be built", in one line. */
+  idea: string;
+}
+
+/** Routine work found in one job ad (by the jobs module). */
+export interface JobAutomation {
+  /** "most" = the main work looks routine; "part" = some of it does. */
+  level: "most" | "part";
+  /** JobTask keys, the main one first. */
+  tasks: string[];
+  /** Words from the ad, so people can see why the job is listed. */
+  evidence: string[];
+}
+
+export interface Job {
+  /** Stable id: "<source>:<id at the source>", e.g. "adzuna:4600012345". */
+  id: string;
+  title: string;
+  company: string;
+  city: string;
+  /** e.g. "Bhandup". null when only the city is known. */
+  locality: string | null;
+  /** e.g. "Bhandup West". */
+  area: string | null;
+  isCityWide: boolean;
+  locationText: string;
+  categoryLabel: string | null;
+  jobType: string | null;
+  /** Yearly INR. */
+  salaryMin: number | null;
+  salaryMax: number | null;
+  /** Salary as written by the source, e.g. "₹15,000 - ₹22,000 per month". */
+  salaryText: string | null;
+  postedAt: string | null;
+  lastSeenAt: string | null;
+  status: JobStatus;
+  statusNote: string | null;
+  /** Open unchanged in a new tab (the job sources require it). */
+  applyUrl: string;
+  source: string;
+  publisher: string | null;
+  /** REQUIRED by the job sources: show on every job card, e.g. "Jobs by Adzuna". */
+  attribution: string;
+  attributionUrl: string | null;
+  /** Same key = same work at the same company: shown as one card. Not in older files. */
+  groupKey?: string | null;
+  /** null = no routine work found in this ad. */
+  automation: JobAutomation | null;
+}
+
+export interface JobLocalityCount {
+  name: string;
+  jobs: number;
+}
+
+export interface JobCityAreas {
+  city: string;
+  totalJobs: number;
+  cityWideJobs: number;
+  localities: JobLocalityCount[];
+}
+
+export interface JobsData {
+  jobs: Job[];
+  /** Empty when the file was written by an older jobs module: the page then shows no jobs. */
+  tasks: JobTask[];
+  areas: JobCityAreas[];
+  generatedAt: string | null;
+  /** false when the list comes from GitHub: a hosted site cannot save "This job is closed" reports. */
+  canReport: boolean;
+  /** true = made-up jobs for testing. */
+  isSample: boolean;
+}

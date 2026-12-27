@@ -1,0 +1,1382 @@
+[
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600000792",
+  "title": "<strong>HR Recruiter</strong>",
+  "description": "We are hiring a HR Recruiter for our Andheri East office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-10T07:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600000792?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Pinecrest Media"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Andheri East, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Andheri East"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "hr-jobs",
+   "label": "HR & Recruitment Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Mumbai",
+  "latitude": 19.1136,
+  "longitude": 72.8697,
+  "salary_min": 240000,
+  "salary_max": 400000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600007644",
+  "title": "Python Developer",
+  "description": "We are hiring a Python Developer for our Bhandup office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-10T07:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600007644?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Konkan Retail LLP"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Bhandup, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Bhandup"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Mumbai",
+  "salary_min": 600000,
+  "salary_max": 1200000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600008658",
+  "title": "Inside Sales Executive",
+  "description": "We are hiring a Inside Sales Executive for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-20T15:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600008658?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Udaan Staffing Solutions"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "sales-jobs",
+   "label": "Sales Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "permanent",
+  "_searched_city": "Mumbai"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600013403",
+  "title": "Python Developer",
+  "description": "We are hiring a Python Developer for our Goregaon office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-16T20:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600013403?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "BlueHarbor Logistics"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Goregaon, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Goregaon"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Mumbai",
+  "latitude": 19.1663,
+  "longitude": 72.8526,
+  "salary_min": 600000,
+  "salary_max": 1200000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600016482",
+  "title": "Data Analyst",
+  "description": "We are hiring a Data Analyst for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-20T22:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600016482?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Sahyadri Finserv"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai, Maharashtra",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Mumbai",
+  "latitude": 19.076,
+  "longitude": 72.8777,
+  "salary_min": 450000,
+  "salary_max": 900000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600023488",
+  "title": "Digital Marketing Executive",
+  "description": "We are hiring a Digital Marketing Executive for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-27T23:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600023488?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Metro Ledger Accountants"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "pr-advertising-marketing-jobs",
+   "label": "PR, Advertising & Marketing Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "contract",
+  "_searched_city": "Mumbai",
+  "salary_min": 250000,
+  "salary_max": 480000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600032900",
+  "title": "React Frontend Developer",
+  "description": "We are hiring a React Frontend Developer for our Powai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-18T00:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600032900?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Pinecrest Media"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Powai, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Powai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "contract",
+  "_searched_city": "Mumbai",
+  "latitude": 19.1176,
+  "longitude": 72.906
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600034835",
+  "title": "<strong>Accounts Executive</strong>",
+  "description": "We are hiring a Accounts Executive for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T17:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600034835?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Lotus Care BPO"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai, Maharashtra",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "accounting-finance-jobs",
+   "label": "Accounting & Finance Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Mumbai",
+  "latitude": 19.076,
+  "longitude": 72.8777,
+  "salary_min": 250000,
+  "salary_max": 420000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600043979",
+  "title": "Civil Site Engineer",
+  "description": "We are hiring a Civil Site Engineer for our Bhandup West office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T15:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600043979?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Tejas Infra Projects"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Bhandup West, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Bhandup West"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "engineering-jobs",
+   "label": "Engineering Jobs"
+  },
+  "contract_time": "part_time",
+  "contract_type": null,
+  "_searched_city": "Mumbai",
+  "latitude": 19.145,
+  "longitude": 72.937,
+  "salary_min": 300000,
+  "salary_max": 540000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600045513",
+  "title": "Back Office Executive",
+  "description": "We are hiring a Back Office Executive for our Mulund (E) office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-18T01:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600045513?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Metro Ledger Accountants"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mulund (E), Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "permanent",
+  "_searched_city": "Mumbai"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600052815",
+  "title": "Accounts Executive",
+  "description": "We are hiring a Accounts Executive for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-21T00:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600052815?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Lotus Care BPO"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "accounting-finance-jobs",
+   "label": "Accounting & Finance Jobs"
+  },
+  "contract_time": "part_time",
+  "contract_type": "permanent",
+  "_searched_city": "Mumbai"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600054734",
+  "title": "HR Recruiter",
+  "description": "We are hiring a HR Recruiter for our Andheri East office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-20T18:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600054734?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Nimbus Softworks Pvt Ltd"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Andheri East, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Andheri East"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "hr-jobs",
+   "label": "HR & Recruitment Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Mumbai",
+  "latitude": 19.1136,
+  "longitude": 72.8697,
+  "salary_min": 240000,
+  "salary_max": 400000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600056055",
+  "title": "Civil Site Engineer",
+  "description": "We are hiring a Civil Site Engineer for our Malad West office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-06T04:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600056055?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Metro Ledger Accountants"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Malad West, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Malad"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "engineering-jobs",
+   "label": "Engineering Jobs"
+  },
+  "contract_time": null,
+  "contract_type": null,
+  "_searched_city": "Mumbai",
+  "latitude": 19.1874,
+  "longitude": 72.8484,
+  "salary_min": 300000,
+  "salary_max": 540000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600062860",
+  "title": "Civil Site Engineer",
+  "description": "We are hiring a Civil Site Engineer for our Goregaon office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-14T22:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600062860?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Lotus Care BPO"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Goregaon, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Goregaon"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "engineering-jobs",
+   "label": "Engineering Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "permanent",
+  "_searched_city": "Mumbai",
+  "latitude": 19.1663,
+  "longitude": 72.8526,
+  "salary_min": 300000,
+  "salary_max": 540000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600063058",
+  "title": "<strong>Inside Sales Executive</strong>",
+  "description": "We are hiring a Inside Sales Executive for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-15T18:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600063058?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Udaan Staffing Solutions"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "sales-jobs",
+   "label": "Sales Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Mumbai",
+  "salary_min": 240000,
+  "salary_max": 420000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600073050",
+  "title": "Civil Site Engineer",
+  "description": "We are hiring a Civil Site Engineer for our Goregaon office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-12T15:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600073050?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Tejas Infra Projects"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Goregaon, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Goregaon"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "engineering-jobs",
+   "label": "Engineering Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Mumbai",
+  "latitude": 19.1663,
+  "longitude": 72.8526
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600080532",
+  "title": "Back Office Executive",
+  "description": "We are hiring a Back Office Executive for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T16:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600080532?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Lotus Care BPO"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "contract",
+  "_searched_city": "Mumbai",
+  "salary_min": 160000,
+  "salary_max": 240000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600083655",
+  "title": "Warehouse Supervisor",
+  "description": "We are hiring a Warehouse Supervisor for our Malad West office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-18T07:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600083655?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Konkan Retail LLP"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Malad West, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai",
+    "Malad"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "logistics-warehouse-jobs",
+   "label": "Logistics & Warehouse Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "permanent",
+  "_searched_city": "Mumbai",
+  "latitude": 19.1874,
+  "longitude": 72.8484,
+  "salary_min": 240000,
+  "salary_max": 360000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600086134",
+  "title": "<strong>Data Analyst</strong>",
+  "description": "We are hiring a Data Analyst for our Thane West office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-20T16:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600086134?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Sahyadri Finserv"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Thane West, Thane",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane",
+    "Thane West"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "part_time",
+  "contract_type": null,
+  "_searched_city": "Thane",
+  "latitude": 19.2183,
+  "longitude": 72.9781,
+  "salary_min": 450000,
+  "salary_max": 900000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600090267",
+  "title": "Back Office Executive",
+  "description": "We are hiring a Back Office Executive for our Thane office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-16T22:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600090267?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Udaan Staffing Solutions"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Thane, Maharashtra",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": "part_time",
+  "contract_type": "contract",
+  "_searched_city": "Thane",
+  "salary_min": 160000,
+  "salary_max": 240000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600095377",
+  "title": "Digital Marketing Executive",
+  "description": "We are hiring a Digital Marketing Executive for our Thane office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-06T07:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600095377?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "BlueHarbor Logistics"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Thane, Maharashtra",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "pr-advertising-marketing-jobs",
+   "label": "PR, Advertising & Marketing Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Thane",
+  "salary_min": 250000,
+  "salary_max": 480000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600103837",
+  "title": "Digital Marketing Executive",
+  "description": "We are hiring a Digital Marketing Executive for our Thane 400601 office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T09:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600103837?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Konkan Retail LLP"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Thane 400601",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "pr-advertising-marketing-jobs",
+   "label": "PR, Advertising & Marketing Jobs"
+  },
+  "contract_time": "part_time",
+  "contract_type": "permanent",
+  "_searched_city": "Thane",
+  "salary_min": 250000,
+  "salary_max": 480000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600108116",
+  "title": "Data Entry Operator",
+  "description": "We are hiring a Data Entry Operator for our Ghodbunder Road office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T17:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600108116?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Tejas Infra Projects"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Ghodbunder Road, Thane",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Thane",
+  "latitude": 19.26,
+  "longitude": 72.97
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600113518",
+  "title": "Data Entry Operator",
+  "description": "We are hiring a Data Entry Operator for our Kalwa office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-27T13:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600113518?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Konkan Retail LLP"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Kalwa, Thane",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane",
+    "Kalwa"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "permanent",
+  "_searched_city": "Thane",
+  "latitude": 19.196,
+  "longitude": 72.999
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600121999",
+  "title": "React Frontend Developer",
+  "description": "We are hiring a React Frontend Developer for our Wagle Estate office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-15T18:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600121999?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Tejas Infra Projects"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Wagle Estate, Thane",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "permanent",
+  "_searched_city": "Thane",
+  "latitude": 19.201,
+  "longitude": 72.956
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600131914",
+  "title": "<strong>Digital Marketing Executive</strong>",
+  "description": "We are hiring a Digital Marketing Executive for our Ghodbunder Road office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-15T22:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600131914?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Metro Ledger Accountants"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Ghodbunder Road, Thane",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "pr-advertising-marketing-jobs",
+   "label": "PR, Advertising & Marketing Jobs"
+  },
+  "contract_time": "part_time",
+  "contract_type": "contract",
+  "_searched_city": "Thane",
+  "latitude": 19.26,
+  "longitude": 72.97,
+  "salary_min": 250000,
+  "salary_max": 480000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600137448",
+  "title": "Inside Sales Executive",
+  "description": "We are hiring a Inside Sales Executive for our Thane office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-16T03:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600137448?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Metro Ledger Accountants"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Thane, Maharashtra",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "sales-jobs",
+   "label": "Sales Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Thane"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600139413",
+  "title": "HR Recruiter",
+  "description": "We are hiring a HR Recruiter for our Thane 400601 office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T21:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600139413?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Konkan Retail LLP"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Thane 400601",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "hr-jobs",
+   "label": "HR & Recruitment Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "permanent",
+  "_searched_city": "Thane",
+  "salary_min": 240000,
+  "salary_max": 400000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600147002",
+  "title": "Data Analyst",
+  "description": "We are hiring a Data Analyst for our Thane 400601 office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-09T21:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600147002?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Sahyadri Finserv"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Thane 400601",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Thane"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "permanent",
+  "_searched_city": "Thane"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600154627",
+  "title": "<strong>Python Developer</strong>",
+  "description": "We are hiring a Python Developer for our Airoli office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-20T13:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600154627?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "BlueHarbor Logistics"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Airoli, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai",
+    "Airoli"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": null,
+  "contract_type": null,
+  "_searched_city": "Navi Mumbai",
+  "latitude": 19.159,
+  "longitude": 72.9986
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600156774",
+  "title": "Customer Support Executive",
+  "description": "We are hiring a Customer Support Executive for our Ghansoli office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-28T09:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600156774?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Nimbus Softworks Pvt Ltd"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Ghansoli, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "customer-services-jobs",
+   "label": "Customer Services Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Navi Mumbai"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600160232",
+  "title": "Customer Support Executive",
+  "description": "We are hiring a Customer Support Executive for our Kharghar office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-16T09:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600160232?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Arcwave Technologies"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Kharghar, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai",
+    "Kharghar"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "customer-services-jobs",
+   "label": "Customer Services Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Navi Mumbai",
+  "latitude": 19.033,
+  "longitude": 73.0297,
+  "salary_min": 180000,
+  "salary_max": 300000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600162380",
+  "title": "Accounts Executive",
+  "description": "We are hiring a Accounts Executive for our Ghansoli office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-10T08:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600162380?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Tejas Infra Projects"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Ghansoli, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "accounting-finance-jobs",
+   "label": "Accounting & Finance Jobs"
+  },
+  "contract_time": null,
+  "contract_type": null,
+  "_searched_city": "Navi Mumbai",
+  "salary_min": 250000,
+  "salary_max": 420000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600164868",
+  "title": "Data Entry Operator",
+  "description": "We are hiring a Data Entry Operator for our Airoli office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-27T17:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600164868?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Pinecrest Media"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Airoli, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai",
+    "Airoli"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "contract",
+  "_searched_city": "Navi Mumbai",
+  "latitude": 19.159,
+  "longitude": 72.9986
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600167692",
+  "title": "Back Office Executive",
+  "description": "We are hiring a Back Office Executive for our Vashi office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T05:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600167692?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Metro Ledger Accountants"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Vashi, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai",
+    "Vashi"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Navi Mumbai",
+  "latitude": 19.0771,
+  "longitude": 72.9986,
+  "salary_min": 160000,
+  "salary_max": 240000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600171764",
+  "title": "Data Analyst",
+  "description": "We are hiring a Data Analyst for our Ghansoli office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-18T03:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600171764?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Arcwave Technologies"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Ghansoli, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": "permanent",
+  "_searched_city": "Navi Mumbai",
+  "salary_min": 450000,
+  "salary_max": 900000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600180047",
+  "title": "<strong>Data Analyst</strong>",
+  "description": "We are hiring a Data Analyst for our Kharghar office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-12T14:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600180047?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Pinecrest Media"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Kharghar, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai",
+    "Kharghar"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "it-jobs",
+   "label": "IT Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Navi Mumbai",
+  "latitude": 19.033,
+  "longitude": 73.0297,
+  "salary_min": 450000,
+  "salary_max": 900000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600184301",
+  "title": "Data Entry Operator",
+  "description": "We are hiring a Data Entry Operator for our Airoli office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-27T16:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600184301?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Konkan Retail LLP"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Airoli, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai",
+    "Airoli"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "admin-jobs",
+   "label": "Admin Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "permanent",
+  "_searched_city": "Navi Mumbai",
+  "latitude": 19.159,
+  "longitude": 72.9986,
+  "salary_min": 150000,
+  "salary_max": 220000,
+  "salary_is_predicted": "1"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600188244",
+  "title": "Digital Marketing Executive",
+  "description": "We are hiring a Digital Marketing Executive for our Belapur office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-17T20:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600188244?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Sahyadri Finserv"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Belapur, Navi Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "pr-advertising-marketing-jobs",
+   "label": "PR, Advertising & Marketing Jobs"
+  },
+  "contract_time": "full_time",
+  "contract_type": null,
+  "_searched_city": "Navi Mumbai",
+  "latitude": 19.0235,
+  "longitude": 73.04,
+  "salary_min": 250000,
+  "salary_max": 480000,
+  "salary_is_predicted": "0"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600190587",
+  "title": "Customer Support Executive",
+  "description": "We are hiring a Customer Support Executive for our Navi Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-12-13T01:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600190587?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "BlueHarbor Logistics"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Navi Mumbai, Maharashtra",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Navi Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "customer-services-jobs",
+   "label": "Customer Services Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "permanent",
+  "_searched_city": "Navi Mumbai"
+ },
+ {
+  "__CLASS__": "Adzuna::API::Response::Job",
+  "id": "4600190598",
+  "title": "Inside Sales Executive",
+  "description": "We are hiring a Inside Sales Executive for our Mumbai office. <br>Good communication skills required &amp; immediate joiners preferred...",
+  "created": "2026-11-20T15:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600190598?se=sample",
+  "company": {
+   "__CLASS__": "Adzuna::API::Response::Company",
+   "display_name": "Udaan Staffing Solutions"
+  },
+  "location": {
+   "__CLASS__": "Adzuna::API::Response::Location",
+   "display_name": "Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "category": {
+   "__CLASS__": "Adzuna::API::Response::Category",
+   "tag": "sales-jobs",
+   "label": "Sales Jobs"
+  },
+  "contract_time": null,
+  "contract_type": "permanent",
+  "_searched_city": "Mumbai"
+ },
+ {
+  "id": "4600190599",
+  "title": "",
+  "description": "No title job",
+  "created": "2026-12-17T10:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/x?se=sample",
+  "location": {
+   "display_name": "Mumbai"
+  },
+  "_searched_city": "Mumbai"
+ },
+ {
+  "id": "4600190600",
+  "title": "Store Manager",
+  "description": "Old listing",
+  "created": "2026-10-01T10:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600190600?se=sample",
+  "company": {
+   "display_name": "Konkan Retail LLP"
+  },
+  "location": {
+   "display_name": "Ghatkopar East, Mumbai",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Mumbai"
+   ]
+  },
+  "_searched_city": "Mumbai"
+ },
+ {
+  "id": "4600190601",
+  "title": "Remote Content Writer",
+  "description": "Work from home",
+  "created": "2026-12-16T10:00:00Z",
+  "redirect_url": "https://www.adzuna.in/land/ad/4600190601?se=sample",
+  "company": {
+   "display_name": "Pinecrest Media"
+  },
+  "location": {
+   "display_name": "Pune, Maharashtra",
+   "area": [
+    "India",
+    "Maharashtra",
+    "Pune"
+   ]
+  },
+  "_searched_city": "Mumbai"
+ }
+]
